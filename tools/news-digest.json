@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:43:15+00:00",
-  "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+  "generatedAt": "2026-11-29T13:18:55+00:00",
+  "lastAttemptAt": "2026-11-29T13:18:55+00:00",
   "provenance": "publisher-rss-headlines",
   "feeds": [
     {
@@ -10,9 +10,39 @@
       "name": "NPR",
       "url": "https://feeds.npr.org/1001/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
+        {
+          "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "5 ways states could expand voting access after Democrats' election gains",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Spaniards vote in contentious election that could see far-right gains",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Beach Boys co-founder Mike Love dies",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+          "date": "2026-11-29"
+        },
         {
           "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
           "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
@@ -22,36 +52,6 @@
           "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
           "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
           "date": "2026-11-28"
-        },
-        {
-          "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "Perspective: A hero's name lives on",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "New wave of Democratic attorneys general may reshape the justice system",
-          "url": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "Sudan's lost generation: War is stealing the childhood of millions",
-          "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -61,23 +61,33 @@
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
-          "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+          "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
           "date": "2026-11-29"
         },
         {
-          "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
-          "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-28"
+          "title": "Education secretary says curriculum changes will widen routes to success",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Man charged with 16-year-old girl's murder",
+          "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+          "url": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Downing Street shelves plans to strip Lord Mandelson of his peerage",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29"
         },
         {
           "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
@@ -85,19 +95,9 @@
           "date": "2026-11-29"
         },
         {
-          "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
-          "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+          "title": "'They just kept killing': Ex-president's murder trial re-opens memories of violent drug war",
+          "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
           "date": "2026-11-28"
-        },
-        {
-          "title": "Pupils to learn financial literacy and how to spot misinformation",
-          "url": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "Ministers consider new funding to support terror victims",
-          "url": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-29"
         },
         {
           "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
@@ -112,18 +112,23 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
-          "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+          "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
           "date": "2026-11-29"
         },
         {
           "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
           "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
           "date": "2026-11-28"
+        },
+        {
+          "title": "Spaniards vote in general election with PM Sanchez in tight race",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29"
         },
         {
           "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
@@ -136,11 +141,6 @@
           "date": "2026-11-29"
         },
         {
-          "title": "Argentina's bid to stop Falklands oil drilling rejected",
-          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-28"
-        },
-        {
           "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
           "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
           "date": "2026-11-28"
@@ -151,8 +151,8 @@
           "date": "2026-11-28"
         },
         {
-          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
           "date": "2026-11-28"
         }
       ]
@@ -163,47 +163,47 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
-          "title": "Domestic abuse survivors find strength through boxing",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
+          "title": "Flames rise from burning ship near Strait of Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
           "date": "2026-11-29"
         },
         {
-          "title": "Netanyahu proposes rotational govt as he fights for survival",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+          "title": "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
+          "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
           "date": "2026-11-29"
         },
         {
-          "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+          "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+          "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
           "date": "2026-11-29"
         },
         {
-          "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
-          "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+          "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
           "date": "2026-11-29"
         },
         {
-          "title": "Police officer set on fire during Albania protests",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+          "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
+          "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
           "date": "2026-11-29"
         },
         {
-          "title": "Electric scooter interrupts Polish football match",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+          "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
           "date": "2026-11-29"
         },
         {
-          "title": "Men in Vienna rally against violence towards women",
-          "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+          "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
+          "url": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
           "date": "2026-11-29"
         },
         {
-          "title": "Can the US regain influence in the Sahel?",
-          "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+          "title": "Reconstruction: How America rewrote the end of slavery",
+          "url": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
           "date": "2026-11-29"
         }
       ]
@@ -214,8 +214,8 @@
       "name": "The Guardian",
       "url": "https://www.theguardian.com/world/rss",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
           "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
@@ -265,9 +265,24 @@
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
+        {
+          "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Spaniards vote in contentious election that could see far-right gains",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+          "date": "2026-11-29"
+        },
         {
           "title": "Why Spain's upcoming election matters to the world",
           "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
@@ -292,21 +307,6 @@
           "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
           "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
           "date": "2026-11-27"
-        },
-        {
-          "title": "As UN Secretary General's last day approaches, search for his replacement continues",
-          "url": "https://www.npr.org/2026/11/27/nx-s1-6050907/as-un-secretary-generals-last-day-approaches-search-for-his-replacement-continues",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
-          "url": "https://www.npr.org/2026/11/27/g-s1-155990/strobe-talbott-obit",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Congo Ebola outbreak reaches 12,000 cases as some responders evacuate",
-          "url": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders",
-          "date": "2026-11-26"
         }
       ]
     },
@@ -316,48 +316,48 @@
       "name": "Hacker News",
       "url": "https://hnrss.org/frontpage",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
-          "title": "Attention Kmart shoppers – music played over the store PA",
-          "url": "https://www.attentionshoppers.net/",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
           "date": "2026-11-29"
         },
         {
-          "title": "Cryptography Incident Review Group",
-          "url": "https://cirg.org/",
+          "title": "Domes",
+          "url": "https://www.shelterpub.com/domes",
           "date": "2026-11-29"
         },
         {
-          "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
-          "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+          "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+          "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
           "date": "2026-11-29"
         },
         {
-          "title": "Lua as a Query Language",
-          "url": "https://remy.wang/blog/lua-ql.html",
+          "title": "Get a Cable Modem Go to Jail (1999)",
+          "url": "http://telecom.csail.mit.edu/judy-sammel.html",
           "date": "2026-11-29"
         },
         {
-          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-          "url": "https://github.com/Zabaca/peat",
-          "date": "2026-11-28"
+          "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+          "url": "https://arxiv.org/abs/2609.37693",
+          "date": "2026-11-29"
         },
         {
-          "title": "PocketBase has moved off GitHub",
-          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-          "date": "2026-11-28"
+          "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+          "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+          "date": "2026-11-29"
         },
         {
-          "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-          "url": "https://trost.co/venndetta/",
-          "date": "2026-11-28"
+          "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+          "url": "https://github.com/petabyt/clanker-rkqemu",
+          "date": "2026-11-29"
         },
         {
-          "title": "The importance of understanding what the fuck is going on",
-          "url": "https://blog.jsbarretto.com/post/understanding",
-          "date": "2026-11-28"
+          "title": "Hacker Laws",
+          "url": "https://github.com/dwmkerr/hacker-laws",
+          "date": "2026-11-29"
         }
       ]
     },
@@ -367,8 +367,8 @@
       "name": "Ars Technica",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
           "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
@@ -418,9 +418,19 @@
       "name": "The Verge",
       "url": "https://www.theverge.com/rss/index.xml",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
+        {
+          "title": "The AO3 outage that threw the fanfic world into chaos",
+          "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "The best Cyber Monday deals you can already shop",
+          "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+          "date": "2026-11-29"
+        },
         {
           "title": "Almost every great Black Friday deal is still available",
           "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
@@ -450,16 +460,6 @@
           "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
           "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
           "date": "2026-11-28"
-        },
-        {
-          "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
-          "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-          "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-          "date": "2026-11-28"
         }
       ]
     },
@@ -469,48 +469,48 @@
       "name": "Wired",
       "url": "https://www.wired.com/feed/rss",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
-          "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
-          "url": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
+          "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
+          "url": "https://www.wired.com/story/best-black-friday-phone-deals-11-29-26/",
           "date": "2026-11-29"
         },
         {
-          "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
-          "url": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
+          "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
+          "url": "https://www.wired.com/story/best-black-friday-toy-deals-11-29-26/",
           "date": "2026-11-29"
         },
         {
-          "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
-          "url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
-          "date": "2026-11-28"
+          "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
+          "url": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026/",
+          "date": "2026-11-29"
         },
         {
-          "title": "The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off",
-          "url": "https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/",
-          "date": "2026-11-28"
+          "title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
+          "url": "https://www.wired.com/story/black-friday-apple-deals-11-27-2026/",
+          "date": "2026-11-29"
         },
         {
-          "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
-          "url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
-          "date": "2026-11-28"
+          "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
+          "url": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac/",
+          "date": "2026-11-29"
         },
         {
-          "title": "HexClad Pans Black Friday Sale: Save Up to $70 (2026)",
-          "url": "https://www.wired.com/story/hexclad-black-friday-sale-11-28-2026/",
-          "date": "2026-11-28"
+          "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
+          "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
+          "date": "2026-11-29"
         },
         {
-          "title": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)",
-          "url": "https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/",
-          "date": "2026-11-28"
+          "title": "I Found the 44 Best Black Friday Tech Deals, Up to 50% Off (2026)",
+          "url": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/",
+          "date": "2026-11-29"
         },
         {
-          "title": "Air Purifier Black Friday Sale: Levoit, Blueair (2026)",
-          "url": "https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/",
-          "date": "2026-11-28"
+          "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+          "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+          "date": "2026-11-29"
         }
       ]
     },
@@ -520,8 +520,8 @@
       "name": "MIT Technology Review",
       "url": "https://www.technologyreview.com/stories.rss",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
           "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
@@ -572,7 +572,7 @@
       "url": "https://www.espn.com/espn/rss/news",
       "status": "stale",
       "generatedAt": "2026-11-15T21:46:03+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
           "title": "Sources: Lions DE Hutchinson feared to have suffered significant knee injury",
@@ -622,48 +622,48 @@
       "name": "CBS Sports",
       "url": "https://www.cbssports.com/rss/headlines",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
-          "title": "Texas lands No. 1 overall prospect Beckham Black as Longhorns continue recruiting momentum under Sean Miller",
-          "url": "https://www.cbssports.com/college-basketball/news/beckham-black-commitment-texas-longhorns-sean-miller-no-1-2027-recruting/",
+          "title": "NFL picks against the spread, Week 12 2026: Expert ATS picks, best bets, predictions, player props for Nov. 29",
+          "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-12-2026-expert-ats-picks-best-bets-predictions-player-props-for-nov-29/",
           "date": "2026-11-29"
         },
         {
-          "title": "Lane Kiffin's rivalry win upstaged by looming roster overhaul, SEC expulsion vote for LSU",
-          "url": "https://www.cbssports.com/college-football/news/lane-kiffins-win-upstaged-roster-overhaul-sec-expulsion-vote-lsu/",
+          "title": "Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets",
+          "url": "https://www.cbssports.com/betting/news/borgata-promo-code/",
           "date": "2026-11-29"
         },
         {
-          "title": "Tracking FBS conference championship scenarios: Big Ten still unsettled entering Week 13",
-          "url": "https://www.cbssports.com/college-football/news/conference-championship-scenarios-2026-big-ten-sec-acc-big-12/",
+          "title": "NFL Week 12 expert picks, predictions, best bets: Who wins 49ers-Seahawks showdown? Will Vikings rebound?",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-12-expert-picks-hub-odds-best-bets-49ers-seahawks/",
           "date": "2026-11-29"
         },
         {
-          "title": "After another collapse, South Carolina must find a way to end the Shane Beamer era",
-          "url": "https://www.cbssports.com/college-football/news/shane-beamer-south-carolina-hot-seat-clemson/",
+          "title": "Prisco's Week 12 NFL picks: Browns over Raiders on 'SNF,' Vikings roll",
+          "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-12-nfl-picks-odds-expert-picks/",
           "date": "2026-11-29"
         },
         {
-          "title": "Alabama vs. Auburn prediction, pick, odds, spread: No. 6 Crimson Tide, Tigers clash in 2026 Iron Bowl",
-          "url": "https://www.cbssports.com/college-football/news/alabama-auburn-prediction-pick-iron-bowl-2026-odds-spread-where-to-watch/",
+          "title": "Fantasy Baseball Offseason Tracker: Blue Jays score big with Jazz Chisholm, Adrian Morejon in free agency",
+          "url": "https://www.cbssports.com/fantasy/baseball/news/fantasy-baseball-offseason-tracker-blue-jays-score-big-with-jazz-chisholm-adrian-morejon-in-free-agency/",
           "date": "2026-11-29"
         },
         {
-          "title": "Big Ten Championship Game scenarios: UCLA's loss to USC keeps four teams alive for Indy",
-          "url": "https://www.cbssports.com/college-football/news/big-ten-championship-game-2026-scenarios-tiebreakers-rivalry-week/",
-          "date": "2026-11-28"
+          "title": "College football Week 13 overreactions: Kalen DeBoer's Alabama honeymoon is officially over",
+          "url": "https://www.cbssports.com/college-football/news/college-football-overreactions-week-13-kalen-deboer-alabama-honeymoon-over/",
+          "date": "2026-11-29"
         },
         {
-          "title": "Carson Benge agrees to eight-year, $130 million extension as Mets lock up another young outfielder, per report",
-          "url": "https://www.cbssports.com/mlb/news/carson-benge-new-york-mets-contract-extension/",
-          "date": "2026-11-28"
+          "title": "Bowl projections: Slotting all 47 games as Rivalry Week shakes up postseason picture",
+          "url": "https://www.cbssports.com/college-football/news/college-football-bowl-projections-cfp-bracket-predictions-rivalry-week-2026/",
+          "date": "2026-11-29"
         },
         {
-          "title": "Alabama vs. Auburn prediction, odds: 2026 Iron Bowl picks from 10,000 computer simulations",
-          "url": "https://www.cbssports.com/betting/news/alabama-auburn-prediction-odds-time-2026-iron-bowl-picks-best-bets/",
-          "date": "2026-11-28"
+          "title": "Tomorrow's Top 25 Today: Alabama falls from top 10 as Auburn, Washington enter college football rankings",
+          "url": "https://www.cbssports.com/college-football/news/college-football-rankings-tomorrows-top-25-week-14-2026/",
+          "date": "2026-11-29"
         }
       ]
     },
@@ -673,47 +673,47 @@
       "name": "Yahoo Sports",
       "url": "https://sports.yahoo.com/rss/",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
-          "title": "Becker helps No. 12 Indiana beat rival Purdue 41-14",
-          "url": "https://sports.yahoo.com/college-football/articles/becker-helps-no-12-indiana-033444754.html",
+          "title": "England hold nerve to seal T20 series victory",
+          "url": "https://sports.yahoo.com/cricket/articles/england-hold-nerve-seal-t20-121551314.html",
           "date": "2026-11-29"
         },
         {
-          "title": "6 Tennessee football takeaways from win over Vanderbilt to earn CFP spot",
-          "url": "https://sports.yahoo.com/college-football/articles/6-tennessee-football-takeaways-win-033306164.html",
+          "title": "Fresh Olise injury update emerges",
+          "url": "https://sports.yahoo.com/soccer/articles/fresh-olise-injury-emerges-130900731.html",
           "date": "2026-11-29"
         },
         {
-          "title": "Wizards reportedly fire Brian Keefe after 7-13 start to his third season as full-time head coach",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/wizards-reportedly-fire-brian-keefe-after-7-13-start-to-his-third-season-as-full-time-head-coach-033711028.html",
+          "title": "Just 15 touches: Liverpool player will want to forget about &#8216;anonymous&#8217; first half v Everton",
+          "url": "https://sports.yahoo.com/soccer/articles/just-15-touches-liverpool-player-130700478.html",
           "date": "2026-11-29"
         },
         {
-          "title": "Purdue fails one more test before semester ends",
-          "url": "https://sports.yahoo.com/college-football/articles/purdue-fails-one-more-test-033239480.html",
+          "title": "NFL catch rule needs one major fix after Rashee Rice, Parker Washington rulings",
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-catch-rule-needs-one-130646156.html",
           "date": "2026-11-29"
         },
         {
-          "title": "Monmouth basketball finally has first home game - and loses again. 5 takeaways",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/monmouth-basketball-finally-first-home-033214629.html",
+          "title": "College football top 25 rankings: Updated ESPN FPI after Week 13",
+          "url": "https://sports.yahoo.com/college-football/articles/college-football-top-25-rankings-130459775.html",
           "date": "2026-11-29"
         },
         {
-          "title": "Lakers reveal injury report for Sunday's game versus Grizzlies",
-          "url": "https://sports.yahoo.com/nba/articles/lakers-reveal-injury-report-sundays-033146498.html",
+          "title": "Cristobal Rests Toney For Wake Forest ACC Title Clash",
+          "url": "https://sports.yahoo.com/college-football/articles/cristobal-rests-toney-wake-forest-130444946.html",
           "date": "2026-11-29"
         },
         {
-          "title": "4 things we learned from Ohio State football's win over Michigan",
-          "url": "https://sports.yahoo.com/college-football/articles/4-things-learned-ohio-state-033037623.html",
+          "title": "‘Entitled’ Caleb Williams’ lack of emotional maturity called out by ex-NFL scout",
+          "url": "https://sports.yahoo.com/nfl/articles/entitled-caleb-williams-lack-emotional-130429300.html",
           "date": "2026-11-29"
         },
         {
-          "title": "3 stars from OU's 34-31 win over Mizzou",
-          "url": "https://sports.yahoo.com/college-football/articles/3-stars-ous-34-31-033026306.html",
+          "title": "Arnold Palmer’s longtime press secretary Doc Giffin dies at 98",
+          "url": "https://sports.yahoo.com/golf/articles/arnold-palmer-longtime-press-secretary-130353003.html",
           "date": "2026-11-29"
         }
       ]
@@ -724,9 +724,19 @@
       "name": "MarketWatch",
       "url": "https://feeds.marketwatch.com/marketwatch/topstories/",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
+        {
+          "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
+          "url": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+          "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+          "date": "2026-11-29"
+        },
         {
           "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
           "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
@@ -756,16 +766,6 @@
           "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
           "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
           "date": "2026-11-28"
-        },
-        {
-          "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-          "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "What’s the most tax-efficient way to donate to charity?",
-          "url": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-          "date": "2026-11-28"
         }
       ]
     },
@@ -775,8 +775,8 @@
       "name": "CNBC",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
           "title": "AI data center boom strains construction labor across the U.S.",
@@ -784,9 +784,24 @@
           "date": "2026-11-28"
         },
         {
+          "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+          "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+          "date": "2026-11-29"
+        },
+        {
           "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
           "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
           "date": "2026-11-28"
+        },
+        {
+          "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
+          "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "K-beauty’s global boom draws investors — but can the growth last?",
+          "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+          "date": "2026-11-29"
         },
         {
           "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
@@ -794,28 +809,13 @@
           "date": "2026-11-27"
         },
         {
-          "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-          "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-          "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+          "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+          "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
           "date": "2026-11-28"
         },
         {
           "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
           "url": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-          "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-          "url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
           "date": "2026-11-28"
         }
       ]
@@ -827,7 +827,7 @@
       "url": "https://www.ft.com/rss/home/us",
       "status": "unavailable",
       "generatedAt": null,
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": []
     },
     {
@@ -837,7 +837,7 @@
       "url": "https://www.investopedia.com/feedbuilder/feed/getfeed/?feedName=rss_headline",
       "status": "unavailable",
       "generatedAt": null,
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": []
     },
     {
@@ -846,9 +846,14 @@
       "name": "ScienceDaily",
       "url": "https://www.sciencedaily.com/rss/all.xml",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
+        {
+          "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+          "date": "2026-11-29"
+        },
         {
           "title": "New once-daily pill slashes “bad” cholesterol by up to 65%",
           "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
@@ -865,6 +870,11 @@
           "date": "2026-11-28"
         },
         {
+          "title": "Why damaged nerves struggle to heal may come down to a single protein",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+          "date": "2026-11-29"
+        },
+        {
           "title": "Scientists create stunning, non-fading paint without a single pigment",
           "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
           "date": "2026-11-28"
@@ -878,16 +888,6 @@
           "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
           "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
           "date": "2026-11-28"
-        },
-        {
-          "title": "Sleeping 9 hours a night after 50 may be a surprising warning sign",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261127203617.htm",
-          "date": "2026-11-28"
-        },
-        {
-          "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-          "date": "2026-11-27"
         }
       ]
     },
@@ -897,9 +897,14 @@
       "name": "NASA",
       "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
+        {
+          "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+          "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+          "date": "2026-11-29"
+        },
         {
           "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
           "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
@@ -934,11 +939,6 @@
           "title": "Seeking Refuge on Resolution Island",
           "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
           "date": "2026-11-26"
-        },
-        {
-          "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
-          "url": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
-          "date": "2026-11-25"
         }
       ]
     },
@@ -948,8 +948,8 @@
       "name": "New Scientist",
       "url": "https://www.newscientist.com/feed/home",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
           "title": "CRISPR is now being used to control genes, not just edit them",
@@ -999,8 +999,8 @@
       "name": "Nature",
       "url": "https://www.nature.com/nature.rss",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
           "title": "The haunting loveliness of boglands: Books in brief",
@@ -1051,7 +1051,7 @@
       "url": "https://hnrss.org/frontpage?q=kubernetes+OR+terraform+OR+devops+OR+SRE+OR+platform",
       "status": "stale",
       "generatedAt": "2026-11-04T06:12:38+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
           "title": "Show HN: Kairos – Open-source risk and fraud decisioning platform",
@@ -1066,8 +1066,8 @@
       "name": "The New Stack",
       "url": "https://thenewstack.io/feed/",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
           "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
@@ -1118,7 +1118,7 @@
       "url": "https://devops.com/feed/",
       "status": "stale",
       "generatedAt": "2026-10-11T18:03:26+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
           "title": "The Agent Failure Your Approval Gate Can’t Catch",
@@ -1168,8 +1168,8 @@
       "name": "CNCF Blog",
       "url": "https://www.cncf.io/feed/",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
           "title": "🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote",
@@ -1219,8 +1219,8 @@
       "name": "SRE Weekly",
       "url": "https://sreweekly.com/feed/",
       "status": "ok",
-      "generatedAt": "2026-11-29T03:43:15+00:00",
-      "lastAttemptAt": "2026-11-29T03:43:15+00:00",
+      "generatedAt": "2026-11-29T13:18:55+00:00",
+      "lastAttemptAt": "2026-11-29T13:18:55+00:00",
       "items": [
         {
           "title": "SRE Weekly Issue #544",
