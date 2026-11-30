@@ -12,35 +12,11 @@
   ],
   "comments_feed": "Disabled for RSS",
   "fetch_errors": {
-    "baseball": [
+    "MichiganWolverines": [
+      "Best of 24h",
       "Best of Week",
       "Hot",
-      "Best of Hour",
-      "Best of 24h"
-    ],
-    "CoDCompetitive": [
-      "Best of Hour",
-      "Best of 24h",
-      "Best of Week",
-      "Hot"
-    ],
-    "soccer": [
-      "Best of Hour",
-      "Best of 24h",
-      "Best of Week",
-      "Hot"
-    ],
-    "formula1": [
-      "Best of Hour",
-      "Best of 24h",
-      "Best of Week",
-      "Hot"
-    ],
-    "MichiganWolverines": [
-      "Best of Hour",
-      "Best of 24h",
-      "Best of Week",
-      "Hot"
+      "Best of Hour"
     ],
     "DetroitLions": [
       "Best of Hour",
@@ -79,6 +55,30 @@
       "Hot"
     ],
     "nba": [
+      "Best of Hour",
+      "Best of 24h",
+      "Best of Week",
+      "Hot"
+    ],
+    "baseball": [
+      "Best of Hour",
+      "Best of 24h",
+      "Best of Week",
+      "Hot"
+    ],
+    "CoDCompetitive": [
+      "Best of Hour",
+      "Best of 24h",
+      "Best of Week",
+      "Hot"
+    ],
+    "soccer": [
+      "Best of Hour",
+      "Best of 24h",
+      "Best of Week",
+      "Hot"
+    ],
+    "formula1": [
       "Best of Hour",
       "Best of 24h",
       "Best of Week",
@@ -828,180 +828,6 @@
       ]
     },
     "baseball": {
-      "Best of Week": [
-        {
-          "title": "THE NEW YORK YANKEES HAVE BEEN ELIMINATED FROM 2026 WORLD SERIES CONTENTION",
-          "author": "CosmicPegasus",
-          "score": 0,
-          "url": "https://www.reddit.com/r/baseball/comments/1x0g9kv/the_new_york_yankees_have_been_eliminated_from/",
-          "selftext": "",
-          "created_utc": 1791429199,
-          "num_comments": 0,
-          "id": "1x0g9kv",
-          "subreddit": "baseball",
-          "link_url": "https://www.reddit.com/r/baseball/comments/1x0g9kv/the_new_york_yankees_have_been_eliminated_from/",
-          "is_self": true,
-          "upvote_ratio": 0,
-          "flair": "",
-          "comments": [],
-          "metadata_source": "rss"
-        },
-        {
-          "title": "[highlight] Junior Caminero- “Let the Yankees fans talk now. Let them watch the whole thing. Talk Now. What ya gonna say? Daaaaa Yankees lose”",
-          "author": "WayAcrossTheWorld",
-          "score": 0,
-          "url": "https://www.reddit.com/r/baseball/comments/1x0rfl0/highlight_junior_caminero_let_the_yankees_fans/",
-          "selftext": "",
-          "created_utc": 1791467377,
-          "num_comments": 0,
-          "id": "1x0rfl0",
-          "subreddit": "baseball",
-          "link_url": "https://www.reddit.com/r/baseball/comments/1x0rfl0/highlight_junior_caminero_let_the_yankees_fans/",
-          "is_self": true,
-          "upvote_ratio": 0,
-          "flair": "",
-          "comments": [],
-          "metadata_source": "rss"
-        },
-        {
-          "title": "[HIGHLIGHT] JACKSON CHOURIO! WALKS IT OFF! BREWERS GO UP 2-0!",
-          "author": "MLBOfficial",
-          "score": 0,
-          "url": "https://www.reddit.com/r/baseball/comments/1wxtlwx/highlight_jackson_chourio_walks_it_off_brewers_go/",
-          "selftext": "",
-          "created_utc": 1791156229,
-          "num_comments": 0,
-          "id": "1wxtlwx",
-          "subreddit": "baseball",
-          "link_url": "https://www.reddit.com/r/baseball/comments/1wxtlwx/highlight_jackson_chourio_walks_it_off_brewers_go/",
-          "is_self": true,
-          "upvote_ratio": 0,
-          "flair": "",
-          "comments": [],
-          "metadata_source": "rss"
-        },
-        {
-          "title": "[Talkin'Baseball] Chris Sale and Yoshinobu Yamamoto show each other respect before facing off in NLDS Game 3",
-          "author": "VirtuousFool",
-          "score": 0,
-          "url": "https://www.reddit.com/r/baseball/comments/1wzfx6f/talkinbaseball_chris_sale_and_yoshinobu_yamamoto/",
-          "selftext": "",
-          "created_utc": 1791324843,
-          "num_comments": 0,
-          "id": "1wzfx6f",
-          "subreddit": "baseball",
-          "link_url": "https://www.reddit.com/r/baseball/comments/1wzfx6f/talkinbaseball_chris_sale_and_yoshinobu_yamamoto/",
-          "is_self": true,
-          "upvote_ratio": 0,
-          "flair": "",
-          "comments": [],
-          "metadata_source": "rss"
-        },
-        {
-          "title": "Manny Machado was shocked to see Justin Verlander: \"Hey, didn't you just retire man!?\"",
-          "author": "Mission_Pay_3373",
-          "score": 0,
-          "url": "https://www.reddit.com/r/baseball/comments/1wzpkrt/manny_machado_was_shocked_to_see_justin_verlander/",
-          "selftext": "",
-          "created_utc": 1791355373,
-          "num_comments": 0,
-          "id": "1wzpkrt",
-          "subreddit": "baseball",
-          "link_url": "https://www.reddit.com/r/baseball/comments/1wzpkrt/manny_machado_was_shocked_to_see_justin_verlander/",
-          "is_self": true,
-          "upvote_ratio": 0,
-          "flair": "",
-          "comments": [],
-          "metadata_source": "rss"
-        }
-      ],
-      "Hot": [
-        {
-          "title": "[General Discussion] Around the Horn & Game Thread Index - 11/3/26",
-          "author": "DodgerBot",
-          "score": 0,
-          "url": "https://www.reddit.com/r/baseball/comments/1xmojcc/general_discussion_around_the_horn_game_thread/",
-          "selftext": "",
-          "created_utc": 1793698207,
-          "num_comments": 0,
-          "id": "1xmojcc",
-          "subreddit": "baseball",
-          "link_url": "https://www.reddit.com/r/baseball/comments/1xmojcc/general_discussion_around_the_horn_game_thread/",
-          "is_self": true,
-          "upvote_ratio": 0,
-          "flair": "",
-          "comments": [],
-          "metadata_source": "rss"
-        },
-        {
-          "title": "I'm Anthony Castrovince, senior writer for MLB.com. I’ll be covering the offseason, including the ongoing CBA negotiations. AMA at 2pm ET!",
-          "author": "Anthony_Castrovince",
-          "score": 0,
-          "url": "https://www.reddit.com/r/baseball/comments/1xm3nhl/im_anthony_castrovince_senior_writer_for_mlbcom/",
-          "selftext": "",
-          "created_utc": 1793640786,
-          "num_comments": 0,
-          "id": "1xm3nhl",
-          "subreddit": "baseball",
-          "link_url": "https://www.reddit.com/r/baseball/comments/1xm3nhl/im_anthony_castrovince_senior_writer_for_mlbcom/",
-          "is_self": true,
-          "upvote_ratio": 0,
-          "flair": "",
-          "comments": [],
-          "metadata_source": "rss"
-        },
-        {
-          "title": "[Matt Carpenter] Teaching from experience. Unfortunately. 😂⚾️",
-          "author": "malliabu",
-          "score": 0,
-          "url": "https://www.reddit.com/r/baseball/comments/1xms8y9/matt_carpenter_teaching_from_experience/",
-          "selftext": "",
-          "created_utc": 1793710639,
-          "num_comments": 0,
-          "id": "1xms8y9",
-          "subreddit": "baseball",
-          "link_url": "https://www.reddit.com/r/baseball/comments/1xms8y9/matt_carpenter_teaching_from_experience/",
-          "is_self": true,
-          "upvote_ratio": 0,
-          "flair": "",
-          "comments": [],
-          "metadata_source": "rss"
-        },
-        {
-          "title": "At his current pace, Giancarlo Stanton will pass Rickey Henderson as the all time stolen base leader sometime in the 3360 Season.",
-          "author": "JonMatrix",
-          "score": 0,
-          "url": "https://www.reddit.com/r/baseball/comments/1xmkehr/at_his_current_pace_giancarlo_stanton_will_pass/",
-          "selftext": "",
-          "created_utc": 1793683074,
-          "num_comments": 0,
-          "id": "1xmkehr",
-          "subreddit": "baseball",
-          "link_url": "https://www.reddit.com/r/baseball/comments/1xmkehr/at_his_current_pace_giancarlo_stanton_will_pass/",
-          "is_self": true,
-          "upvote_ratio": 0,
-          "flair": "",
-          "comments": [],
-          "metadata_source": "rss"
-        },
-        {
-          "title": "Kid Names EVERY WORLD SERIES WINNER For a 100% on the Midterm",
-          "author": "habichuelacondulce",
-          "score": 0,
-          "url": "https://www.reddit.com/r/baseball/comments/1xm7v2k/kid_names_every_world_series_winner_for_a_100_on/",
-          "selftext": "",
-          "created_utc": 1793649823,
-          "num_comments": 0,
-          "id": "1xm7v2k",
-          "subreddit": "baseball",
-          "link_url": "https://www.reddit.com/r/baseball/comments/1xm7v2k/kid_names_every_world_series_winner_for_a_100_on/",
-          "is_self": true,
-          "upvote_ratio": 0,
-          "flair": "",
-          "comments": [],
-          "metadata_source": "rss"
-        }
-      ],
       "Best of Hour": [
         {
           "title": "WSJ: MLB is preparing for “the nuclear option”—that the players could move to dissolve the MLBPA and file an antitrust lawsuit",
@@ -1169,6 +995,180 @@
           "id": "1xtz7vr",
           "subreddit": "baseball",
           "link_url": "https://www.reddit.com/r/baseball/comments/1xtz7vr/jacob_misiorowski_is_the_first_pitcher_to_win_a/",
+          "is_self": true,
+          "upvote_ratio": 0,
+          "flair": "",
+          "comments": [],
+          "metadata_source": "rss"
+        }
+      ],
+      "Best of Week": [
+        {
+          "title": "THE NEW YORK YANKEES HAVE BEEN ELIMINATED FROM 2026 WORLD SERIES CONTENTION",
+          "author": "CosmicPegasus",
+          "score": 0,
+          "url": "https://www.reddit.com/r/baseball/comments/1x0g9kv/the_new_york_yankees_have_been_eliminated_from/",
+          "selftext": "",
+          "created_utc": 1791429199,
+          "num_comments": 0,
+          "id": "1x0g9kv",
+          "subreddit": "baseball",
+          "link_url": "https://www.reddit.com/r/baseball/comments/1x0g9kv/the_new_york_yankees_have_been_eliminated_from/",
+          "is_self": true,
+          "upvote_ratio": 0,
+          "flair": "",
+          "comments": [],
+          "metadata_source": "rss"
+        },
+        {
+          "title": "[highlight] Junior Caminero- “Let the Yankees fans talk now. Let them watch the whole thing. Talk Now. What ya gonna say? Daaaaa Yankees lose”",
+          "author": "WayAcrossTheWorld",
+          "score": 0,
+          "url": "https://www.reddit.com/r/baseball/comments/1x0rfl0/highlight_junior_caminero_let_the_yankees_fans/",
+          "selftext": "",
+          "created_utc": 1791467377,
+          "num_comments": 0,
+          "id": "1x0rfl0",
+          "subreddit": "baseball",
+          "link_url": "https://www.reddit.com/r/baseball/comments/1x0rfl0/highlight_junior_caminero_let_the_yankees_fans/",
+          "is_self": true,
+          "upvote_ratio": 0,
+          "flair": "",
+          "comments": [],
+          "metadata_source": "rss"
+        },
+        {
+          "title": "[HIGHLIGHT] JACKSON CHOURIO! WALKS IT OFF! BREWERS GO UP 2-0!",
+          "author": "MLBOfficial",
+          "score": 0,
+          "url": "https://www.reddit.com/r/baseball/comments/1wxtlwx/highlight_jackson_chourio_walks_it_off_brewers_go/",
+          "selftext": "",
+          "created_utc": 1791156229,
+          "num_comments": 0,
+          "id": "1wxtlwx",
+          "subreddit": "baseball",
+          "link_url": "https://www.reddit.com/r/baseball/comments/1wxtlwx/highlight_jackson_chourio_walks_it_off_brewers_go/",
+          "is_self": true,
+          "upvote_ratio": 0,
+          "flair": "",
+          "comments": [],
+          "metadata_source": "rss"
+        },
+        {
+          "title": "[Talkin'Baseball] Chris Sale and Yoshinobu Yamamoto show each other respect before facing off in NLDS Game 3",
+          "author": "VirtuousFool",
+          "score": 0,
+          "url": "https://www.reddit.com/r/baseball/comments/1wzfx6f/talkinbaseball_chris_sale_and_yoshinobu_yamamoto/",
+          "selftext": "",
+          "created_utc": 1791324843,
+          "num_comments": 0,
+          "id": "1wzfx6f",
+          "subreddit": "baseball",
+          "link_url": "https://www.reddit.com/r/baseball/comments/1wzfx6f/talkinbaseball_chris_sale_and_yoshinobu_yamamoto/",
+          "is_self": true,
+          "upvote_ratio": 0,
+          "flair": "",
+          "comments": [],
+          "metadata_source": "rss"
+        },
+        {
+          "title": "Manny Machado was shocked to see Justin Verlander: \"Hey, didn't you just retire man!?\"",
+          "author": "Mission_Pay_3373",
+          "score": 0,
+          "url": "https://www.reddit.com/r/baseball/comments/1wzpkrt/manny_machado_was_shocked_to_see_justin_verlander/",
+          "selftext": "",
+          "created_utc": 1791355373,
+          "num_comments": 0,
+          "id": "1wzpkrt",
+          "subreddit": "baseball",
+          "link_url": "https://www.reddit.com/r/baseball/comments/1wzpkrt/manny_machado_was_shocked_to_see_justin_verlander/",
+          "is_self": true,
+          "upvote_ratio": 0,
+          "flair": "",
+          "comments": [],
+          "metadata_source": "rss"
+        }
+      ],
+      "Hot": [
+        {
+          "title": "[General Discussion] Around the Horn & Game Thread Index - 11/3/26",
+          "author": "DodgerBot",
+          "score": 0,
+          "url": "https://www.reddit.com/r/baseball/comments/1xmojcc/general_discussion_around_the_horn_game_thread/",
+          "selftext": "",
+          "created_utc": 1793698207,
+          "num_comments": 0,
+          "id": "1xmojcc",
+          "subreddit": "baseball",
+          "link_url": "https://www.reddit.com/r/baseball/comments/1xmojcc/general_discussion_around_the_horn_game_thread/",
+          "is_self": true,
+          "upvote_ratio": 0,
+          "flair": "",
+          "comments": [],
+          "metadata_source": "rss"
+        },
+        {
+          "title": "I'm Anthony Castrovince, senior writer for MLB.com. I’ll be covering the offseason, including the ongoing CBA negotiations. AMA at 2pm ET!",
+          "author": "Anthony_Castrovince",
+          "score": 0,
+          "url": "https://www.reddit.com/r/baseball/comments/1xm3nhl/im_anthony_castrovince_senior_writer_for_mlbcom/",
+          "selftext": "",
+          "created_utc": 1793640786,
+          "num_comments": 0,
+          "id": "1xm3nhl",
+          "subreddit": "baseball",
+          "link_url": "https://www.reddit.com/r/baseball/comments/1xm3nhl/im_anthony_castrovince_senior_writer_for_mlbcom/",
+          "is_self": true,
+          "upvote_ratio": 0,
+          "flair": "",
+          "comments": [],
+          "metadata_source": "rss"
+        },
+        {
+          "title": "[Matt Carpenter] Teaching from experience. Unfortunately. 😂⚾️",
+          "author": "malliabu",
+          "score": 0,
+          "url": "https://www.reddit.com/r/baseball/comments/1xms8y9/matt_carpenter_teaching_from_experience/",
+          "selftext": "",
+          "created_utc": 1793710639,
+          "num_comments": 0,
+          "id": "1xms8y9",
+          "subreddit": "baseball",
+          "link_url": "https://www.reddit.com/r/baseball/comments/1xms8y9/matt_carpenter_teaching_from_experience/",
+          "is_self": true,
+          "upvote_ratio": 0,
+          "flair": "",
+          "comments": [],
+          "metadata_source": "rss"
+        },
+        {
+          "title": "At his current pace, Giancarlo Stanton will pass Rickey Henderson as the all time stolen base leader sometime in the 3360 Season.",
+          "author": "JonMatrix",
+          "score": 0,
+          "url": "https://www.reddit.com/r/baseball/comments/1xmkehr/at_his_current_pace_giancarlo_stanton_will_pass/",
+          "selftext": "",
+          "created_utc": 1793683074,
+          "num_comments": 0,
+          "id": "1xmkehr",
+          "subreddit": "baseball",
+          "link_url": "https://www.reddit.com/r/baseball/comments/1xmkehr/at_his_current_pace_giancarlo_stanton_will_pass/",
+          "is_self": true,
+          "upvote_ratio": 0,
+          "flair": "",
+          "comments": [],
+          "metadata_source": "rss"
+        },
+        {
+          "title": "Kid Names EVERY WORLD SERIES WINNER For a 100% on the Midterm",
+          "author": "habichuelacondulce",
+          "score": 0,
+          "url": "https://www.reddit.com/r/baseball/comments/1xm7v2k/kid_names_every_world_series_winner_for_a_100_on/",
+          "selftext": "",
+          "created_utc": 1793649823,
+          "num_comments": 0,
+          "id": "1xm7v2k",
+          "subreddit": "baseball",
+          "link_url": "https://www.reddit.com/r/baseball/comments/1xm7v2k/kid_names_every_world_series_winner_for_a_100_on/",
           "is_self": true,
           "upvote_ratio": 0,
           "flair": "",
@@ -1851,7 +1851,6 @@
       "Hot": []
     },
     "MichiganWolverines": {
-      "Best of Hour": [],
       "Best of 24h": [
         {
           "title": "Official “FIRE KYLE WHITTINGHAM AND THIS ENTIRE COACHING STAFF EXCEPT JAY HILL TONIGHT” Thread",
@@ -2112,7 +2111,8 @@
           "comments": [],
           "metadata_source": "rss"
         }
-      ]
+      ],
+      "Best of Hour": []
     },
     "DetroitLions": {
       "Best of Hour": [],
@@ -3169,31 +3169,31 @@
     }
   },
   "refresh_status": "stale",
-  "last_attempt_at": "2026-11-30T01:40:04+00:00",
+  "last_attempt_at": "2026-11-30T20:33:48+00:00",
   "feed_status": {
     "cfb": {
       "Best of Hour": {
         "status": "stale",
         "generated_at": "2026-10-28T23:40:19+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of 24h": {
         "status": "stale",
         "generated_at": "2026-11-08T14:35:33+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of Week": {
         "status": "stale",
         "generated_at": "2026-10-10T22:59:53+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Hot": {
         "status": "stale",
         "generated_at": "2026-11-13T00:45:04+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       }
     },
@@ -3201,25 +3201,25 @@
       "Best of Hour": {
         "status": "unavailable",
         "generated_at": "2026-06-24T12:04:34.142692",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of 24h": {
         "status": "stale",
         "generated_at": "2026-11-01T23:10:34+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of Week": {
         "status": "stale",
         "generated_at": "2026-11-17T17:08:02+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Hot": {
         "status": "unavailable",
         "generated_at": "2026-06-24T12:04:34.142692",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       }
     },
@@ -3227,51 +3227,51 @@
       "Best of Hour": {
         "status": "stale",
         "generated_at": "2026-10-15T22:43:40+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of 24h": {
         "status": "unavailable",
         "generated_at": "2026-06-24T12:04:34.142692",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of Week": {
         "status": "stale",
         "generated_at": "2026-10-29T23:40:11+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Hot": {
         "status": "stale",
         "generated_at": "2026-10-15T12:54:35+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       }
     },
     "baseball": {
-      "Best of Week": {
-        "status": "stale",
-        "generated_at": "2026-10-11T23:15:29+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
-        "reason": "fetch_failed"
-      },
-      "Hot": {
-        "status": "stale",
-        "generated_at": "2026-11-03T15:30:55+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
-        "reason": "rate_limited"
-      },
       "Best of Hour": {
         "status": "stale",
         "generated_at": "2026-11-11T15:40:07+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of 24h": {
         "status": "stale",
         "generated_at": "2026-11-12T16:23:40+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
+        "reason": "rate_limited"
+      },
+      "Best of Week": {
+        "status": "stale",
+        "generated_at": "2026-10-11T23:15:29+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
+        "reason": "rate_limited"
+      },
+      "Hot": {
+        "status": "stale",
+        "generated_at": "2026-11-03T15:30:55+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       }
     },
@@ -3279,25 +3279,25 @@
       "Best of Hour": {
         "status": "stale",
         "generated_at": "2026-11-03T15:30:55+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of 24h": {
         "status": "stale",
         "generated_at": "2026-10-14T22:44:24+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of Week": {
         "status": "stale",
         "generated_at": "2026-11-10T15:51:40+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Hot": {
         "status": "stale",
         "generated_at": "2026-10-31T13:56:06+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       }
     },
@@ -3305,25 +3305,25 @@
       "Best of Hour": {
         "status": "stale",
         "generated_at": "2026-11-16T17:33:04+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of 24h": {
         "status": "unavailable",
         "generated_at": "2026-06-24T12:04:34.142692",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of Week": {
         "status": "stale",
         "generated_at": "2026-10-30T23:19:53+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Hot": {
         "status": "stale",
         "generated_at": "2026-11-09T17:52:39+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       }
     },
@@ -3331,51 +3331,51 @@
       "Best of Hour": {
         "status": "stale",
         "generated_at": "2026-10-30T14:37:57+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of 24h": {
         "status": "unavailable",
         "generated_at": "2026-06-24T12:04:34.142692",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of Week": {
         "status": "stale",
         "generated_at": "2026-11-15T23:36:38+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Hot": {
         "status": "unavailable",
         "generated_at": "2026-06-24T12:04:34.142692",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       }
     },
     "MichiganWolverines": {
-      "Best of Hour": {
-        "status": "unavailable",
-        "generated_at": "2026-06-24T12:04:34.142692",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
-        "reason": "rate_limited"
-      },
       "Best of 24h": {
         "status": "stale",
         "generated_at": "2026-11-08T23:14:00+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
-        "reason": "rate_limited"
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
+        "reason": "fetch_failed"
       },
       "Best of Week": {
         "status": "stale",
         "generated_at": "2026-11-05T00:34:20+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Hot": {
         "status": "stale",
         "generated_at": "2026-10-13T15:19:51+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
+        "reason": "rate_limited"
+      },
+      "Best of Hour": {
+        "status": "unavailable",
+        "generated_at": "2026-06-24T12:04:34.142692",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       }
     },
@@ -3383,25 +3383,25 @@
       "Best of Hour": {
         "status": "unavailable",
         "generated_at": "2026-06-24T12:04:34.142692",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of 24h": {
         "status": "unavailable",
         "generated_at": "2026-06-24T12:04:34.142692",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of Week": {
         "status": "stale",
         "generated_at": "2026-11-14T00:30:31+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Hot": {
         "status": "stale",
         "generated_at": "2026-06-24T12:04:34.142692",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       }
     },
@@ -3409,25 +3409,25 @@
       "Best of Hour": {
         "status": "stale",
         "generated_at": "2026-11-10T02:26:24+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of 24h": {
         "status": "stale",
         "generated_at": "2026-10-15T22:43:40+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of Week": {
         "status": "stale",
         "generated_at": "2026-11-11T00:17:01+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Hot": {
         "status": "stale",
         "generated_at": "2026-11-03T01:53:32+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       }
     },
@@ -3435,25 +3435,25 @@
       "Best of Hour": {
         "status": "stale",
         "generated_at": "2026-11-17T02:39:53+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of 24h": {
         "status": "stale",
         "generated_at": "2026-11-06T15:25:51+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of Week": {
         "status": "stale",
         "generated_at": "2026-11-15T15:02:09+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Hot": {
         "status": "stale",
         "generated_at": "2026-10-09T10:04:26+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       }
     },
@@ -3461,25 +3461,25 @@
       "Best of Hour": {
         "status": "stale",
         "generated_at": "2026-11-12T01:42:25+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of 24h": {
         "status": "stale",
         "generated_at": "2026-10-16T22:15:23+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Best of Week": {
         "status": "stale",
         "generated_at": "2026-10-14T22:44:24+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       },
       "Hot": {
         "status": "stale",
         "generated_at": "2026-10-16T12:46:16+00:00",
-        "last_attempt_at": "2026-11-30T01:40:04+00:00",
+        "last_attempt_at": "2026-11-30T20:33:48+00:00",
         "reason": "rate_limited"
       }
     }
