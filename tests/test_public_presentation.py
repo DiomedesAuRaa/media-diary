@@ -108,6 +108,19 @@ class PublicPresentationTests(unittest.TestCase):
         long_note='é🎬\n'*900
         self.assertEqual(long_note,records({'movies':[{'Movie':'x','Note':long_note}]})[0]['row']['Note'])
 
+    def test_work_history_orders_ratings_and_separates_remakes(self):
+        base = {'Movie': 'Shared', 'Director': 'Director', 'Date Released': '1993'}
+        later = {**base, 'Date Watched/Rated': '2025-02-01', 'Rating': '9', 'Note': '<b>New</b>'}
+        earlier = {**base, 'Movie': ' Shared  ', 'Date Watched/Rated': '2020-02-01', 'Rating': '6'}
+        remake = {**base, 'Date Released': '2015', 'Rating': '2'}
+        data = {'movies': [later, remake, earlier]}
+        html = detail(data, records(data)[0])
+        self.assertIn('6 → 9 (out of 10)', html)
+        history, other = html.split('<h2>Entries with this title</h2>')
+        self.assertIn('&lt;b&gt;New&lt;/b&gt;', history)
+        self.assertNotIn('Rating: 2/10', history)
+        self.assertIn('Rating: 2/10', other)
+
     def test_watchlist_history_never_marks_diary_row_as_current(self):
         row={'Movie':'Same','Date Watched/Rated':'2025-01-01','Rating':'8','Note':'n'}
         data={'movies':[row], 'movies_watchlist':[row]}

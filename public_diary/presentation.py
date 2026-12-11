@@ -39,6 +39,42 @@ def date_value(value):
         except (ValueError,TypeError):pass
     return ''
 
+
+def normalize_history_field(value):
+    return ' '.join((value or '').split()).casefold()
+
+
+def work_history(row, candidates, config):
+    """Group only sessions with matching title, creator and recorded release date."""
+    fields = (config['title_column'], *config['api_fields'])
+
+    def identity(record):
+        return tuple(normalize_history_field(record.get(field)) for field in fields)
+
+    work = identity(row)
+    if not all(work):
+        return [], ''
+    sessions = [item for item in candidates if identity(item['row']) == work]
+    date_field = config['auto_fields'][0]
+    sessions.sort(key=lambda item: date_value(item['row'].get(date_field, '')) or '9999')
+    if len(sessions) < 2:
+        return [], ''
+    dates = [date_value(item['row'].get(date_field, '')) for item in sessions]
+    ratings = [item['row'].get('Rating', '') for item in sessions]
+    # Same-day records and missing values cannot establish a full chronology.
+    trend = ''
+    if all(dates) and len(set(dates)) == len(dates) and all(str(n) in {str(i) for i in range(1, 11)} for n in ratings):
+        trend = '<p>Ratings over time · ' + ' → '.join(esc(n) for n in ratings) + ' (out of 10)</p>'
+    return sessions, trend
+
+
+def history_section(sessions, trend, render_session):
+    if not sessions:
+        return ''
+    entries = ''.join(render_session(item) for item in sessions)
+    return ('<section><h2>Work history</h2><p>Grouped by matching title, creator and release or publication date.</p>'
+            + trend + '<ol class="match-history">' + entries + '</ol></section>')
+
 def years(data, mode='diary'):
     values=set()
     for item in records(data, mode):
@@ -105,19 +141,29 @@ def detail(data, item, mode='diary'):
     details=''.join(f'<dt>{esc(label)}</dt><dd class="rating-note">{esc(value) if value else "—"}</dd>' if label=='Note' else f'<dt>{esc(label)}</dt><dd>{esc(value) if value else "—"}</dd>' for label,value in fields)
     # Title matches are a readable history aid, not a claim that records share an identity.
     matches=[]
-    folded=title.casefold().strip()
+    folded=normalize_history_field(title)
     for candidate in records(data,'diary'):
-        if candidate['type']!=typ or candidate['row'].get(cfg['title_column'],'').casefold().strip()!=folded:
+        if candidate['type']!=typ or normalize_history_field(candidate['row'].get(cfg['title_column']))!=folded:
             continue
         cr=candidate['row']; matches.append((candidate,cr.get(date,''),cr.get(cfg['api_fields'][1],''),cr.get(cfg['api_fields'][0],''),cr.get('Rating','')))
-    match_parts=[]
-    for candidate,d,c,y,rating in matches:
-        link=(f'<span>Current entry</span>' if mode=='diary' and candidate['key']==item['key'] else
-              f'<a href="{esc(typ+"-diary-"+candidate["key"]+".html")}">View session</a>')
-        match_parts.append(f'<li>{link} · {esc("Date read" if typ=="books" else "Date watched")}: {esc(d) if d else "—"} · {esc(creator_label(typ))}: {esc(c) if c else "—"} · {esc("Publication date" if typ=="books" else "Release date")}: {esc(y) if y else "—"} · Rating: {esc(rating)+"/10" if rating else "—"}</li>')
-    match_html=''.join(match_parts)
+    sessions, trend = work_history(row, [match[0] for match in matches], cfg) if mode == 'diary' else ([], '')
+    grouped_keys = {session['key'] for session in sessions}
+
+    def render_session(candidate, timeline=False):
+        cr = candidate['row']
+        d, c, y, rating = (cr.get(field, '') for field in (date, creator, publication, 'Rating'))
+        link = ('<span>Current entry</span>' if mode == 'diary' and candidate['key'] == item['key'] else
+                f'<a href="{esc(typ+"-diary-"+candidate["key"]+".html")}">View session</a>')
+        note = cr.get('Note', '')
+        note_html = f'<p class="rating-note">{esc(note)}</p>' if timeline and note else ''
+        return f'<li>{link} · {esc("Date read" if typ=="books" else "Date watched")}: {esc(d) if d else "—"} · {esc(creator_label(typ))}: {esc(c) if c else "—"} · {esc("Publication date" if typ=="books" else "Release date")}: {esc(y) if y else "—"} · Rating: {esc(rating)+"/10" if rating else "—"}{note_html}</li>'
+
+    history = history_section(sessions, trend, lambda session: render_session(session, timeline=True))
+    match_html = ''.join(render_session(candidate) for candidate, *_ in matches if candidate['key'] not in grouped_keys)
+    related = (f'<section><h2>Entries with this title</h2><p>These entries share a title and may refer to different editions, releases, or occasions.</p><ul class="match-history">{match_html}</ul></section>'
+               if match_html else '')
     back=f'../{typ}-{mode}-recent-1-full.html'
-    body=f'''<main id="main" data-detail="1"><a class="back" href="{back}">← Back to diary</a><h1>{esc(title)}</h1><p class="detail-kind">{esc(LABELS[typ])}</p><dl class="detail-fields">{details}</dl><section aria-labelledby="history-title"><h2 id="history-title">Entries with this title</h2><p>These entries share a title and may refer to different editions, releases, or occasions.</p><ul class="match-history">{match_html or '<li>No diary title matches.</li>'}</ul></section></main>'''
+    body=f'''<main id="main" data-detail="1"><a class="back" href="{back}">← Back to diary</a><h1>{esc(title)}</h1><p class="detail-kind">{esc(LABELS[typ])}</p><dl class="detail-fields">{details}</dl>{history}{related}</main>'''
     return shell(body,title=f'{title} · Media Diary',prefix='../')
 
 def creator_label(typ):
