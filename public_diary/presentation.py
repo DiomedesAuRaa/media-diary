@@ -83,11 +83,19 @@ def years(data, mode='diary'):
         if value: values.add(value[:4])
     return sorted(values, reverse=True)
 
+def minimum_rating(value):
+    text = str(value)
+    return int(text) if text in ('1','2','3','4','5','6','7','8','9','10') else 0
+
+
 def filtered(data, state):
     rows=records(data,state['mode']); q=state['q'].casefold().strip()
     rows=[r for r in rows if (state['type']=='all' or r['type']==state['type']) and
           (state.get('year','all')=='all' or date_value(r['row'].get(MEDIA_TYPES[r['type']]['auto_fields'][0], '')).startswith(state['year'])) and
           (not q or q in ' '.join(r['row'].values()).casefold())]
+    threshold = state.get('min_rating', 0) if state['mode'] == 'diary' else 0
+    if threshold:
+        rows = [item for item in rows if minimum_rating(item['row'].get('Rating')) >= threshold]
     def key(r):
         cfg=MEDIA_TYPES[r['type']]; row=r['row']; title=row.get(cfg['title_column'],'').casefold()
         if state['sort']=='title':return (title,r['type'])
@@ -110,10 +118,11 @@ def normalized(params):
     return {'type':value('type','all') if value('type','all') in LABELS else 'all',
             'mode':'later' if value('mode','diary')=='later' else 'diary',
             'sort':value('sort','recent') if value('sort','recent') in ('recent','rating','title') else 'recent',
-            'q':value('q','')[:300], 'page':page, 'compact':value('compact','0')=='1', 'year':year}
+            'q':value('q','')[:300], 'page':page, 'compact':value('compact','0')=='1', 'year':year, 'min_rating':minimum_rating(value('min_rating',0)) if value('mode','diary')!='later' else 0}
 
 def url(state, **changes):
     p={**state,**changes};p['compact']='1' if p.get('compact') else '0'
+    if not p.get('min_rating'): p.pop('min_rating',None)
     return '?' + urlencode(p)
 
 def shell(body, *, compact=False, title='Media Diary', prefix=''):
@@ -187,8 +196,8 @@ def year_summary(data, year='all'):
 def browse(data, state):
     def link(current, **changes):
         updated={**current,**changes}
-        if updated['mode']=='later': updated['year']='all'
-        return static_name(updated) + (url(updated) if updated.get('q') or updated.get('year','all')!='all' else '')
+        if updated['mode']=='later': updated.update(year='all', min_rating=0)
+        return static_name(updated) + (url(updated) if updated.get('q') or updated.get('year','all')!='all' or updated.get('min_rating') else '')
     rows=filtered(data,state);size=8 if state['compact'] else 20;pages=max(1,(len(rows)+size-1)//size)
     state={**state,'page':min(state['page'],pages)};selected=rows[(state['page']-1)*size:state['page']*size]
     nav=''.join(f'<a href="{link(state,type=k,page=1)}" {"aria-current=page" if state["type"]==k else ""}>{v}</a>' for k,v in LABELS.items())
@@ -211,8 +220,15 @@ def browse(data, state):
     action=''
     year_opts='<option value="all">Any year</option>'+''.join(f'<option value="{y}" {"selected" if state["year"]==y else ""}>{y}</option>' for y in years(data,state['mode']))
     summary=year_summary(data,state['year']) if state['mode']=='diary' else ''
-    body=f'''<main id="main" class="browse" data-public="1"><h1>Media diary</h1><nav class="categories" aria-label="Category">{nav}</nav><div class="toolbar"><nav class="modes" aria-label="List">{modes}</nav>{action}<a class="view-switch" href="{link(state,compact=not state['compact'],page=1)}">{'Full view' if state['compact'] else 'Compact view'}</a></div><form class="find" method="get">{hidden}<label class="sr-only" for="q">Search titles, creators, and other diary fields</label><input id="q" name="q" type="search" placeholder="Search diary" value="{esc(state['q'])}" disabled><button disabled>Find</button><details class="browse-filters" {'open' if state['sort']!='recent' or state['year']!='all' else ''}><summary>Sort &amp; year</summary><div class="filter-fields"><label for="sort">Sort</label><select id="sort" name="sort" disabled>{options}</select><label for="year">Completion year</label><select id="year" name="year" disabled {"aria-disabled=true" if state['mode']=='later' else ""}>{year_opts}</select><button type="submit" disabled>Apply filters</button></div></details></form><p class="count">{len(rows)} entries</p><ul class="entries">{items}</ul>{pagination}{summary}</main>'''
+    selected_rating = state.get('min_rating', 0)
+    rating_options = '<option value="0">Any rating</option>' + ''.join(
+        f'<option value="{n}" {"selected" if n == selected_rating else ""}>{n}/10 or higher</option>'
+        for n in range(1, 11))
+    rating_control = ''
+    if state['mode'] == 'diary':
+        rating_control = f'<label for="min_rating">Minimum rating</label><select id="min_rating" name="min_rating" disabled>{rating_options}</select>'
+    body=f'''<main id="main" class="browse" data-public="1"><h1>Media diary</h1><nav class="categories" aria-label="Category">{nav}</nav><div class="toolbar"><nav class="modes" aria-label="List">{modes}</nav>{action}<a class="view-switch" href="{link(state,compact=not state['compact'],page=1)}">{'Full view' if state['compact'] else 'Compact view'}</a></div><form class="find" method="get">{hidden}<label class="sr-only" for="q">Search titles, creators, notes, and other diary fields</label><input id="q" name="q" type="search" placeholder="Search titles &amp; notes" value="{esc(state['q'])}" disabled><button disabled>Find</button><details class="browse-filters" {'open' if state['sort']!='recent' or state['year']!='all' or selected_rating else ''}><summary>Filters</summary><div class="filter-fields"><label for="sort">Sort</label><select id="sort" name="sort" disabled>{options}</select><label for="year">Completion year</label><select id="year" name="year" disabled {"aria-disabled=true" if state['mode']=='later' else ""}>{year_opts}</select>{rating_control}<button type="submit" disabled>Apply filters</button></div></details></form><p class="count">{len(rows)} entries</p><ul class="entries">{items}</ul>{pagination}{summary}</main>'''
     encoded=json.dumps(state).replace('<','\\u003c')
     sort_links=' · '.join(f'<a href="{link(state,sort=key,page=1,q="")}">{label}</a>' for key,label in [('recent','Recent'),('rating','Highest rated'),('title','Title')])
-    body+=f'<script type="application/json" id="diary-state">{encoded}</script><noscript><p class="no-js">Search and year filters need JavaScript. Browse and sort: {sort_links}.</p></noscript>'
+    body+=f'<script type="application/json" id="diary-state">{encoded}</script><noscript><p class="no-js">Search and filters need JavaScript. Browse and sort: {sort_links}.</p></noscript>'
     return shell(body,compact=state['compact'])

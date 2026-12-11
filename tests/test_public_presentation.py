@@ -28,10 +28,10 @@ class PublicPresentationTests(unittest.TestCase):
         html = browse(self.data, normalized({}))
         self.assertIn('id="year" name="year" disabled', html)
         self.assertIn('id="q" name="q" type="search"', html)
-        self.assertIn('placeholder="Search diary" value="" disabled', html)
+        self.assertIn('placeholder="Search titles &amp; notes" value="" disabled', html)
         self.assertIn('name="sort" disabled', html)
         self.assertIn('<button disabled>Find</button>', html)
-        self.assertIn('<noscript><p class="no-js">Search and year filters need JavaScript.', html)
+        self.assertIn('<noscript><p class="no-js">Search and filters need JavaScript.', html)
         self.assertIn('href="tools/"', html)
         self.assertNotIn('Portfolio', html)
         self.assertNotIn('/log?', html)
@@ -107,6 +107,17 @@ class PublicPresentationTests(unittest.TestCase):
         self.assertNotIn('secret',html)
         long_note='é🎬\n'*900
         self.assertEqual(long_note,records({'movies':[{'Movie':'x','Note':long_note}]})[0]['row']['Note'])
+
+    def test_minimum_rating_composes_with_note_search_and_resets_for_later(self):
+        data = {'books': [
+            {'Book': 'High', 'Rating': '9', 'Note': 'Shared phrase'},
+            {'Book': 'Low', 'Rating': '6', 'Note': 'Shared phrase'},
+            {'Book': 'Other', 'Rating': '10', 'Note': 'Different'},
+        ]}
+        state = normalized({'type': 'books', 'q': 'shared phrase', 'min_rating': '8'})
+        self.assertEqual(['High'], [item['row']['Book'] for item in filtered(data, state)])
+        self.assertIn('min_rating=8', browse(data, state))
+        self.assertEqual(0, normalized({'mode': 'later', 'min_rating': '8'})['min_rating'])
 
     def test_work_history_orders_ratings_and_separates_remakes(self):
         base = {'Movie': 'Shared', 'Director': 'Director', 'Date Released': '1993'}
