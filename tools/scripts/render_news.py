@@ -117,16 +117,19 @@ def render(root: Path, config_path=None):
                 visible = entries[first:first + page_size]
                 article_markup = []
                 for source, item in visible:
-                    article_markup.append('<article class="headline"><a href="%s" rel="noopener noreferrer">%s</a><div class="headline-meta">%s%s</div></article>' % (
-                        esc(item["url"]), esc(item["title"]), esc(source), " · " + esc(item["date"]) if item["date"] else ""))
+                    date = esc(item["date"])
+                    age = f' · <time datetime="{date}">{date}</time>' if date else ""
+                    article_markup.append('<article class="headline"><a href="%s" rel="noopener noreferrer"><span>%s</span><span class="headline-meta">%s%s</span></a></article>' % (
+                        esc(item["url"]), esc(item["title"]), esc(source), age))
                 if not visible:
                     article_markup.append('<p class="empty">No headlines are available in this category.</p>')
                 nav = []
                 for other in config["categories"]:
                     current = other == category
                     other_category_page = min(page, page_counts[other][mode])
-                    nav.append('<a class="category-link" href="%s"%s>%s</a>' % (
-                        esc(route(other, other_category_page, mode)), ' aria-current="page"' if current else "", esc(CATEGORY_NAMES.get(other, other.title()))))
+                    featured = ' category-featured' if other in ("top", "general", "tech") else ""
+                    nav.append('<a class="category-link%s" href="%s"%s>%s</a>' % (
+                        featured, esc(route(other, other_category_page, mode)), ' aria-current="page"' if current else "", esc(CATEGORY_NAMES.get(other, other.title()))))
                 choices = ''.join('<option value="%s"%s>%s</option>' % (
                     esc(route(other, 1, mode)), ' selected' if other == category else '',
                     esc(CATEGORY_NAMES.get(other, other.title()))) for other in config["categories"])
@@ -144,7 +147,8 @@ def render(root: Path, config_path=None):
                 status = '<p class="status">Some feeds are using saved headlines or are temporarily unavailable: %s.</p>' % esc(", ".join(statuses[category])) if statuses[category] else ""
                 replacement = '<script>window.NEWS_PAGE_COUNTS=%s;</script><nav class="category-links" aria-label="News categories">%s</nav><main class="category%s" id="cat-%s"><h2>%s</h2>%s%s</main><nav class="pager" aria-label="News pages and display mode">%s</nav><div class="cache-info">Collection attempted %s</div>' % (
                     json.dumps(page_counts), picker + "".join(nav), " compact" if mode == "compact" else "", esc(category), esc(heading), "".join(article_markup), status, "".join(links), esc(readable_time(digest["lastAttemptAt"])))
-                page_html = template.replace(marker, replacement).replace("<!-- GENERATED_AT -->", esc(readable_time(digest.get("generatedAt"))))
+                generated_at = digest.get("generatedAt") or ""
+                page_html = template.replace(marker, replacement).replace("<!-- GENERATED_AT -->", esc(readable_time(generated_at))).replace("<!-- GENERATED_ISO -->", esc(generated_at))
                 root_attrs = f'data-news-category="{esc(category)}" data-news-page="{page}"'
                 if route(category, page, mode) != "news.html":
                     root_attrs += f' data-compact="{1 if mode == "compact" else 0}"'

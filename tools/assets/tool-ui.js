@@ -82,6 +82,7 @@
   var declared = document.documentElement.getAttribute('data-compact');
   var compact = requested !== null ? requested === '1' : (declared !== null ? declared === '1' : (saved === null ? window.innerWidth <= 280 : saved === 'true'));
   document.documentElement.classList.toggle('compact', compact);
+  if (window.dashboardEmbedded === true) document.documentElement.classList.add('dashboard-embedded');
   window.ToolUI = {escape:escapeText, httpURL:httpURL, setHTML:setHTML, replaceHTML:replaceHTML, text:text, storageGet:storageGet, storageSet:storageSet, favoriteTeam:favoriteTeam, fetch:fetchWithTimeout};
   document.addEventListener('DOMContentLoaded', function () {
     // Keep repeated site navigation out of the way for keyboard readers.
@@ -110,8 +111,10 @@
       if (new URL(link.href).pathname === location.pathname) link.setAttribute('aria-current', 'page');
     });
     var first = document.body.querySelector('a.skip, a.tool-skip');
-    if (first) first.insertAdjacentElement('afterend', nav);
-    else document.body.insertBefore(nav,document.body.firstChild);
+    if (window.dashboardEmbedded !== true) {
+      if (first) first.insertAdjacentElement('afterend', nav);
+      else document.body.insertBefore(nav,document.body.firstChild);
+    }
     document.querySelectorAll('.back-btn,.home-link').forEach(function (el) { el.hidden = true; });
     document.querySelectorAll('.last-update,#last-updated,.error,.config-error').forEach(function(el){el.setAttribute('role','status');});
   });

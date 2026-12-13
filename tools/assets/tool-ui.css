@@ -17,6 +17,7 @@ html body { width:auto; max-width:58rem; min-height:100vh; height:auto; max-heig
 html body a { color:var(--tool-link); text-underline-offset:.16em; }
 html body a:hover { color:#a4f0e6; }
 .tool-nav { display:flex; align-items:center; flex-wrap:wrap; gap:.4rem; padding:0 0 .65rem; margin:0 0 .75rem; border-bottom:1px solid var(--tool-border); }
+.dashboard-embedded .tool-nav { display:none; }
 .tool-skip { position:absolute; left:-10000px; top:0; z-index:100; padding:.5rem .75rem; background:var(--tool-focus); }
 html body .tool-skip:focus { left:.5rem; color:var(--tool-bg); }
 .tool-nav a, .tool-nav button { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:.45rem .75rem; border:1px solid transparent; border-radius:.45rem; font-size:.95rem; font-weight:650; text-decoration:none; }

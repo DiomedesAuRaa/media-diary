@@ -10,7 +10,11 @@
 .sports-controls select,.sports-controls input,.sports-controls button { min-height:44px; }
 .sports-controls select,.sports-controls input { width:100%; }
 .sports-date { display:flex; gap:.3rem; align-items:center; }
-.sports-date button { min-width:2.6rem; }
+.sports-date button { flex:none; min-width:2.6rem; white-space:nowrap; }
+.sports-date input { flex:1 1 0; min-width:0; }
+.sports-date button[hidden] { display:none; }
+#sports-date-toggle { display:none; }
+.dashboard-embedded .sports-header h1 { display:none; }
 .sports-meta { margin:.3rem 0; color:var(--tool-muted); font-size:.88rem; }
 .sports-notice { padding:.55rem .7rem; margin:.45rem 0; border-left:3px solid var(--tool-accent); background:var(--tool-surface); }
 .sports-event { min-width:0; padding:.65rem .75rem; margin:.5rem 0; border:1px solid var(--tool-border); border-left:4px solid var(--tool-accent); border-radius:.45rem; background:var(--tool-surface); }
@@ -45,8 +49,12 @@
   .sports-modes a,.sports-controls select,.sports-controls input,.sports-controls button,.sports-pager button { min-height:29px; padding:2px 5px; }
   .sports-modes a { font-size:12px; line-height:1.1; }
   .sports-controls { gap:3px; margin:.25rem 0; }
-  .sports-date { display:grid; grid-template-columns:29px minmax(0,1fr) 29px 42px; gap:3px; min-width:0; }
-  .sports-date > * { min-width:0; width:100%; }
+  [data-sports-mode="scores"] .sports-controls { grid-template-columns:minmax(0,1fr) auto auto; }
+  [data-sports-mode="scores"] .sports-controls > #sports-refresh { grid-column:3; }
+  #sports-date-toggle { display:block; grid-column:2; grid-row:1; }
+  #sports-date-toggle[aria-expanded="false"] ~ .sports-date { display:none; }
+  .sports-date { gap:3px; min-width:0; }
+  .sports-date button { min-width:24px; }
   .sports-controls > #sports-page-label { display:none; }
   .sports-header > p { font-size:11px; line-height:1.2; margin:.1rem 0 .2rem; }
   .sports-meta { margin:.15rem 0; font-size:11px; line-height:1.2; }
@@ -59,8 +67,7 @@
 }
 /* The native date field needs room for its full value and calendar affordance. */
 @media(max-width:280px){
-  .sports-shell .sports-date{grid-template-columns:24px minmax(0,1fr) 24px 42px}
-  .sports-shell .sports-date button{min-width:0;white-space:nowrap;font-size:12px;padding:2px}
+  .sports-shell .sports-date button{min-width:24px;white-space:nowrap;font-size:12px;padding:2px}
   .sports-shell .sports-date input{min-width:0;font-size:12px;padding:2px}
 }
 .skip{position:absolute;left:-10000px;top:0}

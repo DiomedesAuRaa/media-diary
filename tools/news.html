@@ -17,30 +17,43 @@
     .category-link,.page-link,.compact-link,.full-link { display:inline-flex; align-items:center; min-width:44px; min-height:44px; padding:5px 9px; border:1px solid var(--tool-border); border-radius:4px; color:var(--tool-text); text-decoration:none; font-size:12px; }
     .category-link[aria-current="page"],.page-link[aria-current="page"] { background:var(--tool-accent); border-color:var(--tool-accent); color:var(--tool-bg); }
     .category h2 { margin:3px 0 8px; font-size:16px; color:var(--tool-text); }
-    .headline { padding:8px 4px; border-bottom:1px solid var(--tool-border); }
-    .headline a { color:var(--tool-text); text-decoration:none; font-size:14px; } .headline a:hover { text-decoration:underline; }
+    .headline { border-bottom:1px solid var(--tool-border); }
+    .headline a { display:block; min-height:44px; box-sizing:border-box; padding:8px 4px; color:var(--tool-text); text-decoration:none; font-size:14px; }
+    .headline a:hover { text-decoration:underline; }
     .headline-meta,.cache-info,.status,.empty { color:var(--tool-muted); font-size:11px; }
+    .headline-meta { display:block; }
     .status { padding:6px; background:var(--tool-surface); }
     #news-picker { display:none; }
     .header .snapshot-meta { max-width:65%; }
     .news-picker button { padding:3px 8px; }
-    .compact .headline { padding:5px 3px; } .compact .headline a { font-size:14px; } .compact .category h2 { font-size:14px; }
+    .compact .headline a { padding:5px 3px; }
+    .dashboard-embedded .header { justify-content:flex-end; padding:0 0 5px; }
+    .dashboard-embedded .header h1,.dashboard-embedded .compact-link,.dashboard-embedded .full-link { display:none; }
+    @media(max-width:560px) {
+      .category-links { gap:4px; padding:6px 0; align-items:center; }
+      .news-picker-ready .category-links > .category-link:not(.category-featured) { display:none; }
+      .news-picker-ready #news-picker { display:flex; align-items:center; gap:3px; order:1; min-width:0; }
+      #news-picker label { position:absolute; width:1px; height:1px; clip:rect(0,0,0,0); overflow:hidden; }
+      #news-picker select { width:6rem; min-width:0; font-size:12px; }
+      .news-picker-ready #cat-top h2 { position:absolute; width:1px; height:1px; clip:rect(0,0,0,0); overflow:hidden; }
+    }
     @media(max-width:280px) {
       .category-links { flex-wrap:wrap; padding:6px 0; }
       .news-picker-ready .category-links > .category-link { display:none; }
       .news-picker-ready #news-picker { display:flex; align-items:center; flex-wrap:wrap; gap:4px; width:100%; }
-      #news-picker label { width:100%; }
+      #news-picker label { position:static; width:100%; height:auto; clip:auto; }
       #news-picker select { flex:1; min-width:0; }
       .category-link { flex:0 0 auto; }
       .pager { padding:6px 0; }
       .cache-info { margin-top:8px; }
+      .compact .headline a { min-height:29px; }
     }
     @media(max-width:280px) { .compact .category-link,.compact .page-link,.compact .compact-link,.compact .full-link { min-width:30px; min-height:30px; } }
     @media(max-width:360px) { body { padding:8px; } .header h1 { font-size:17px; } .snapshot-meta { font-size:10px; } }
   </style>
 </head>
 <body>
-  <header class="header"><a href="home.html" class="back-btn">← Back</a><h1>NEWS</h1><div class="snapshot-meta">Updated <span id="updated"><!-- GENERATED_AT --></span></div></header>
+  <header class="header"><a href="home.html" class="back-btn">← Back</a><h1>NEWS</h1><div class="snapshot-meta">Updated <time id="updated" datetime="<!-- GENERATED_ISO -->"><!-- GENERATED_AT --></time></div></header>
   <!-- NEWS_SECTIONS -->
   <script>
   (() => {
@@ -73,9 +86,33 @@
       }
     }
     goToState(currentState());
+    const updated = document.getElementById('updated');
+    const updatedDate = new Date(updated.dateTime);
+    if (Number.isFinite(updatedDate.getTime())) {
+      updated.textContent = updatedDate.toLocaleString(undefined, {month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
+    }
+    const now = new Date();
+    const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    document.querySelectorAll('.headline time').forEach(time => {
+      const day = Date.parse(time.dateTime);
+      if (!Number.isFinite(day)) return;
+      const age = Math.round((today - day) / 86400000);
+      if (age >= 0 && age < 7) {
+        time.textContent = age === 0 ? 'Today' : age === 1 ? 'Yesterday' : age + ' days ago';
+      }
+    });
     const picker = document.getElementById('news-picker');
     if (picker) {
       picker.hidden = false;
+      const select = document.getElementById('news-category');
+      if (matchMedia('(min-width:281px) and (max-width:560px)').matches) {
+        const more = document.createElement('option');
+        more.textContent = 'More';
+        more.value = '';
+        more.disabled = true;
+        select.insertBefore(more, select.firstChild);
+        if (['top','general','tech'].includes(currentState().category)) select.value = '';
+      }
       document.documentElement.classList.add('news-picker-ready');
       picker.addEventListener('submit', event => {
         event.preventDefault();

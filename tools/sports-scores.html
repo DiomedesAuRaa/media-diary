@@ -25,11 +25,12 @@
     <div class="sports-controls">
       <label class="sports-sr-label" for="sports-league">League</label>
       <select id="sports-league"><option>Loading…</option></select>
-      <div class="sports-date" aria-label="Score date">
+      <button id="sports-date-toggle" type="button" aria-controls="sports-date-controls" aria-expanded="false">Date</button>
+      <div class="sports-date" id="sports-date-controls" aria-label="Score date">
         <button id="sports-prev-day" type="button" aria-label="Previous day">‹</button>
         <input id="sports-date" type="date" aria-label="Score date">
         <button id="sports-next-day" type="button" aria-label="Next day">›</button>
-        <button id="sports-today" type="button">Today</button>
+        <button id="sports-today" type="button" hidden>Today</button>
       </div>
       <span id="sports-page-label" class="sports-meta sports-page-label">Scores</span>
       <button id="sports-refresh" type="button">Refresh</button>

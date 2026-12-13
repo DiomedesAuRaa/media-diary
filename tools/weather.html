@@ -5,123 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
                                 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23ffc107%27%2F%3E%3Ctext%20x%3D%2750%25%27%20y%3D%2752%25%27%20font-size%3D%2744%27%20text-anchor%3D%27middle%27%20dominant-baseline%3D%27middle%27%20font-family%3D%27Apple%20Color%20Emoji%2CSegoe%20UI%20Emoji%2CSegoe%20UI%20Symbol%2CEmojiSymbols%2Csans-serif%27%20fill%3D%27%23ffffff%27%3E%F0%9F%8C%A4%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E">
     <title>Weather</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: Arial, sans-serif;
-            font-size: 12px;
-            background: #000;
-            color: #fff;
-            padding: 5px;
-            max-width: 240px;
-        }
-        
-        .header {
-            position: sticky;
-            top: 0;
-            background: #000;
-            z-index: 100;
-            padding-bottom: 2px;
-            border-bottom: 1px solid #fff;
-        }
-        
-        .back-btn {
-            display: inline-block;
-            padding: 2px 6px;
-            margin: 2px 0;
-            background: #222;
-            color: #0ff;
-            text-decoration: none;
-            font-size: 10px;
-            border-radius: 3px;
-        }
-        
-        .back-btn:active {
-            background: #333;
-        }
-        
-        h1 {
-            font-size: 14px;
-            text-align: center;
-            padding: 4px 0;
-            margin: 0;
-        }
-        
-        .current {
-            margin-bottom: 12px;
-            border-bottom: 1px solid #444;
-            padding-bottom: 8px;
-        }
-        
-        .weather-row {
-            background: #111;
-            margin: 4px 0;
-            padding: 5px;
-            border-left: 3px solid #0ff;
-        }
-        
-        .label {
-            font-size: 10px;
-            color: #888;
-            margin-bottom: 2px;
-        }
-        
-        .value {
-            font-size: 12px;
-            font-weight: bold;
-            color: #0ff;
-        }
-        
-        .section-title {
-            font-size: 12px;
-            font-weight: bold;
-            color: #0ff;
-            margin: 8px 0 4px 0;
-            padding: 3px 0;
-        }
-        
-        .hourly {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-        
-        .hour {
-            background: #111;
-            padding: 4px;
-            border-left: 3px solid #0ff;
-            font-size: 10px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        
-        .hour-time {
-            font-weight: bold;
-            color: #0ff;
-            min-width: 40px;
-        }
-        
-        .hour-details {
-            display: flex;
-            gap: 8px;
-            flex: 1;
-            justify-content: flex-end;
-        }
-        
-        .hour-temp {
-            font-weight: bold;
-        }
-        
-        .hour-prob {
-            color: #f00;
-        }
-    </style>
     <link rel="stylesheet" href="assets/tool-ui.css">
     <script src="assets/tool-ui.js"></script>
 </head>
@@ -134,123 +17,104 @@
     <section class="current" aria-label="Current conditions">
       <p id="weather-location">Atlanta, Georgia</p>
       <p id="location-status" role="status" aria-live="polite">Loading forecast…</p>
-      <div class="weather-row"><div class="label">Temperature</div><div class="value" id="temp">—</div></div>
-      <div class="weather-row"><div class="label">Condition</div><div class="value" id="desc">—</div></div>
-      <div class="weather-row"><div class="label">Rain this hour</div><div class="value" id="precip">—</div></div>
-      <div class="weather-row"><div class="label">Wind</div><div class="value" id="winds">—</div></div>
-      <div class="weather-row"><div class="label">Local time</div><div class="value" id="time">—</div></div>
+      <div class="weather-summary"><strong id="temp">—</strong><span id="desc">—</span></div>
+      <div class="weather-details"><span id="precip"></span><span id="winds"></span></div>
       <button id="retry-forecast" type="button" hidden>Retry forecast</button>
     </section>
     <details class="location-settings">
       <summary>Change city or use device location</summary>
-      <p class="settings-note">City searches and forecasts are saved on this browser. Device location is optional.</p>
+      <p class="settings-note">Your selected city and recent forecasts are saved on this browser. Device location is optional.</p>
       <form id="location-form" class="location-form">
         <label for="city-input">Choose a city or ZIP code</label>
         <input id="city-input" type="search" maxlength="100" placeholder="City or ZIP code" required>
         <button type="submit">Find</button>
       </form>
+      <p id="city-status" role="status" aria-live="polite"></p>
       <div id="location-results"></div>
       <button id="device-location" type="button">Use device location</button>
       <button id="reset-location" type="button">Atlanta</button>
     </details>
     <noscript><p role="status">Weather forecasts need JavaScript to load. Read the <a href="../index.html">static diary</a> or <a href="news.html">static headlines</a>.</p></noscript>
-    <div class="section-title">Next 24 hours · °F · rain chance</div>
-    <div id="hourly" class="hourly"></div>
+    <section id="hourly-section" hidden>
+      <h2>Coming hours <small>· Rain chance</small></h2>
+      <div id="hourly" class="hourly"></div>
+      <details id="more-hours" hidden><summary>More hourly weather</summary><div id="later-hours" class="hourly"></div></details>
+    </section>
 
     <script>
     let forecastVersion = 0;
     let citySearchVersion = 0;
-    function loadWeather(location){
+    const forecastCacheKey = 'portfolio_weather_forecasts';
+    const byId = id => document.getElementById(id);
+    const weatherCodes = {
+        0:'Clear', 1:'Mainly clear', 2:'Partly cloudy', 3:'Overcast', 45:'Fog', 48:'Rime fog',
+        51:'Light drizzle', 53:'Drizzle', 55:'Dense drizzle', 56:'Freezing drizzle', 57:'Freezing drizzle',
+        61:'Light rain', 63:'Rain', 65:'Heavy rain', 66:'Freezing rain', 67:'Freezing rain',
+        71:'Light snow', 73:'Snow', 75:'Heavy snow', 77:'Snow grains', 80:'Rain showers',
+        81:'Rain showers', 82:'Heavy showers', 85:'Snow showers', 86:'Heavy snow showers',
+        95:'Thunderstorms', 96:'Thunderstorms with hail', 99:'Thunderstorms with hail'
+    };
+    function savedForecasts() {
+        try {
+            const entries = JSON.parse(ToolUI.storageGet(forecastCacheKey));
+            return Array.isArray(entries) ? entries.filter(entry => entry && Number.isFinite(entry.savedAt)) : [];
+        } catch (_) { return []; }
+    }
+    function renderForecast(data) {
+        const current = data && data.current_weather;
+        const hourly = data && data.hourly;
+        const times = hourly && Array.isArray(hourly.time) ? hourly.time : [];
+        const temperature = value => Number.isFinite(value) ? Math.round(value * 9 / 5 + 32) + '°F' : '—';
+        const rain = index => hourly && hourly.precipitation_probability && hourly.precipitation_probability[index];
+        const clock = value => typeof value === 'string' ? value.slice(11, 16) : '';
+        byId('temp').textContent = temperature(current && current.temperature);
+        byId('desc').textContent = current ? weatherCodes[current.weathercode] || 'Conditions unavailable' : '';
+        byId('winds').textContent = current && Number.isFinite(current.windspeed)
+            ? 'Wind ' + Math.round(current.windspeed / 1.609344) + ' mph' : '';
+        const start = current ? times.findIndex(time => time > current.time) : -1;
+        const chance = start >= 0 ? rain(start) : null;
+        byId('precip').textContent = Number.isFinite(chance) ? 'Rain by ' + clock(times[start]) + ' · ' + chance + '%' : '';
+        byId('hourly').replaceChildren();
+        byId('later-hours').replaceChildren();
+        byId('hourly-section').hidden = start < 0;
+        byId('more-hours').hidden = start < 0 || times.length <= start + 4;
+        for (let index = start; index >= 0 && index < Math.min(start + 24, times.length); index++) {
+            const row = ToolUI.text('div', '', 'hour');
+            const details = ToolUI.text('div', '', 'hour-details');
+            const chance = rain(index);
+            details.append(ToolUI.text('span', temperature(hourly.temperature_2m && hourly.temperature_2m[index]), 'hour-temp'),
+                           ToolUI.text('span', Number.isFinite(chance) ? chance + '%' : '—', 'hour-prob'));
+            row.append(ToolUI.text('span', clock(times[index]), 'hour-time'), details);
+            byId(index < start + 4 ? 'hourly' : 'later-hours').appendChild(row);
+        }
+    }
+    function loadWeather(place) {
         const requestVersion = ++forecastVersion;
-        const lat = location.lat;
-        const lon = location.lon;
-        document.getElementById('weather-location').textContent = location.name;
-        document.getElementById('hourly').replaceChildren();
-        document.getElementById('location-status').textContent = 'Loading forecast…';
-        const elTemp = document.getElementById('temp');
-        const elDesc = document.getElementById('desc');
-        const elWinds = document.getElementById('winds');
-        const elTime = document.getElementById('time');
-        const elPrecip = document.getElementById('precip');
-
-        const weatherCodes = {
-            0: 'Clear', 1: 'Mainly clear', 2: 'Partly cloudy', 3: 'Overcast',
-            45: 'Fog', 48: 'Depositing rime fog',
-            51: 'Light drizzle', 53: 'Moderate drizzle', 55: 'Dense drizzle',
-            61: 'Slight rain', 63: 'Moderate rain', 65: 'Heavy rain',
-            71: 'Slight snow', 73: 'Moderate snow', 75: 'Heavy snow',
-            80: 'Rain showers', 81: 'Heavy rain showers', 82: 'Violent rain showers'
-        };
-
-        function cToF(c){ return Math.round((c*9/5)+32); }
-
-        document.getElementById('retry-forecast').hidden = true;
-        ToolUI.fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true&hourly=temperature_2m,precipitation,precipitation_probability&timezone=auto`)
-        .then(r=>r.ok? r.json(): Promise.reject('no data'))
-        .then(data=>{
+        const key = place.lat.toFixed(3) + ',' + place.lon.toFixed(3);
+        const cached = savedForecasts().find(entry => entry.key === key && entry.data && entry.data.current_weather);
+        const status = byId('location-status');
+        const retry = byId('retry-forecast');
+        const savedLabel = () => 'Saved ' + new Date(cached.savedAt).toLocaleString();
+        byId('weather-location').textContent = place.name;
+        renderForecast(cached ? cached.data : null);
+        byId('more-hours').open = false;
+        status.textContent = cached ? savedLabel() + ' · Updating…' : 'Loading forecast…';
+        retry.hidden = true;
+        ToolUI.fetch('https://api.open-meteo.com/v1/forecast?latitude=' + place.lat +
+            '&longitude=' + place.lon + '&current_weather=true&hourly=temperature_2m,precipitation_probability&timezone=auto&forecast_days=2')
+        .then(response => response.ok ? response.json() : Promise.reject(new Error('Forecast unavailable')))
+        .then(data => {
             if (requestVersion !== forecastVersion) return;
-            const cw = data.current_weather;
-            if(!cw){ throw 'no current_weather'; }
-            document.getElementById('location-status').textContent = cw.time ? 'Forecast for ' + cw.time.slice(0, 16).replace('T', ' ') + ' (location time)' : 'Forecast loaded.';
-            const tempC = Math.round(cw.temperature);
-            elTemp.textContent = cToF(tempC) + '°F';
-            elDesc.textContent = weatherCodes[cw.weathercode] || ('Code ' + cw.weathercode);
-            const windKmh = Number(cw.windspeed);
-            elWinds.textContent = Number.isFinite(windKmh) ? Math.round(windKmh / 1.609344) + ' mph' : '—';
-            // show time if available
-            if(data.timezone) elTime.textContent = new Intl.DateTimeFormat(undefined, {dateStyle:'short', timeStyle:'short', timeZone:data.timezone}).format(new Date());
-
-            // precipitation: find matching hourly index for current weather time
-            if(data.hourly && Array.isArray(data.hourly.time) && Array.isArray(data.hourly.precipitation)){
-                const times = data.hourly.time;
-                const amounts = data.hourly.precipitation;
-                const probs = data.hourly.precipitation_probability || [];
-                const target = cw.time;
-                let idx = times.indexOf(target);
-                if(idx === -1){
-                    idx = times.findIndex(t => t >= target);
-                    if (idx < 0) idx = Math.max(0, times.length - 1);
-                }
-                const mm = Number(amounts[idx]);
-                const prob = probs[idx] !== undefined ? probs[idx] : null;
-                let precipitationText = Number.isFinite(mm) ? (mm / 25.4).toFixed(2) + ' in' : '—';
-                if (prob !== null) precipitationText += ' · ' + prob + '% chance';
-                elPrecip.textContent = precipitationText;
-            } else {
-                elPrecip.textContent = '—';
-            }
-
-            // hourly forecast - start from current hour, show next 24 hours
-            if(data.hourly && Array.isArray(data.hourly.time)){
-                const times = data.hourly.time;
-                const temps = data.hourly.temperature_2m || [];
-                const probs = data.hourly.precipitation_probability || [];
-                const container = document.getElementById('hourly');
-                let startIdx = times.findIndex(t => t >= cw.time);
-                if(startIdx === -1) startIdx = 0;
-                
-                for(let i=startIdx;i<Math.min(startIdx+24,times.length);i++){
-                    const h = times[i].slice(11, 16);
-                    const tempC = Math.round(temps[i]);
-                    const tempF = cToF(tempC);
-                    const prob = probs[i] !== undefined ? probs[i] : 0;
-                    const row = ToolUI.text('div', '', 'hour');
-                    const details = ToolUI.text('div', '', 'hour-details');
-                    details.append(ToolUI.text('span', tempF + '°F', 'hour-temp'), ToolUI.text('span', prob + '%', 'hour-prob'));
-                    row.append(ToolUI.text('div', h, 'hour-time'), details);
-                    container.appendChild(row);
-                }
-            }
-        })
-        .catch(err=>{
+            if (!data.current_weather || !Number.isFinite(data.current_weather.temperature)) throw new Error('Missing forecast');
+            const saved = [{key:key, savedAt:Date.now(), data:data}].concat(savedForecasts().filter(entry => entry.key !== key)).slice(0, 6);
+            ToolUI.storageSet(forecastCacheKey, JSON.stringify(saved));
+            renderForecast(data);
+            const observed = data.current_weather.time;
+            status.textContent = observed ? 'As of ' + observed.replace('T', ' ') + ' local time' : 'Forecast updated';
+        }).catch(() => {
             if (requestVersion !== forecastVersion) return;
-            document.getElementById('location-status').textContent = 'Forecast unavailable. Try again later.';
-            document.getElementById('retry-forecast').hidden = false;
-            elTemp.textContent = 'Unavailable';
-            elDesc.textContent = 'Unable to fetch';
-            elWinds.textContent = '—';
-            elTime.textContent = '—';
-            elPrecip.textContent = '—';
+            status.textContent = cached ? savedLabel() + ' · Update unavailable' : 'Forecast unavailable';
+            retry.hidden = false;
         });
     }
     const defaultLocation = {lat:33.749, lon:-84.388, name:'Atlanta, Georgia'};
@@ -274,7 +138,7 @@
     document.getElementById('location-form').addEventListener('submit', async function(event) {
         event.preventDefault();
         const requestVersion = ++citySearchVersion;
-        const status = document.getElementById('location-status');
+        const status = byId('city-status');
         status.textContent = 'Finding cities…';
         const results = document.getElementById('location-results'); results.replaceChildren();
         try {
@@ -292,36 +156,47 @@
         } catch (_) { if (requestVersion === citySearchVersion) status.textContent = 'City search unavailable. Your current setting is unchanged.'; }
     });
     document.getElementById('device-location').addEventListener('click', function() {
-        const status = document.getElementById('location-status');
+        const status = byId('city-status');
         if (!navigator.geolocation) { status.textContent = 'Device location unavailable. Choose a city instead.'; return; }
         status.textContent = 'Waiting for location permission…';
+        const requestVersion = ++citySearchVersion;
         navigator.geolocation.getCurrentPosition(position => {
+            if (requestVersion !== citySearchVersion) return;
             chooseLocation({lat:position.coords.latitude,lon:position.coords.longitude,name:'Device location'});
-        }, () => { status.textContent = 'Location unavailable or permission declined. Choose a city instead.'; }, {timeout:10000,maximumAge:300000});
+        }, () => { if (requestVersion === citySearchVersion) status.textContent = 'Location unavailable or permission declined. Choose a city instead.'; }, {timeout:10000,maximumAge:300000});
     });
     document.getElementById('reset-location').addEventListener('click', () => chooseLocation(defaultLocation));
     </script>
     <style>
-      body { max-width:58rem; padding:1rem; background:var(--tool-bg); color:var(--tool-text); font:16px/1.45 system-ui,sans-serif; }
-      .header { position:static; background:var(--tool-surface); border:1px solid var(--tool-border); border-radius:.5rem; padding:.45rem .65rem; }
-      .back-btn { min-height:44px; display:inline-flex; align-items:center; padding:.4rem .7rem; background:var(--tool-surface-raised); color:var(--tool-link); font-size:1rem; }
-      h1 { text-align:left; font-size:1.35rem; padding:.35rem 0; }
-      #weather-location { font-size:1.1rem; font-weight:700; margin:.7rem 0 .1rem; }
-      #location-status,.settings-note { color:var(--tool-muted); font-size:.9rem; margin:.2rem 0 .5rem; }
-      .current { padding:.55rem 0 .8rem; margin:0; border-color:var(--tool-border); }
-      .weather-row { display:flex; justify-content:space-between; align-items:baseline; gap:.8rem; margin:.3rem 0; padding:.55rem .7rem; background:var(--tool-surface); border:1px solid var(--tool-border); border-left:3px solid var(--tool-accent); border-radius:.35rem; }
-      .label { color:var(--tool-muted); font-size:.9rem; }
-      .value { color:var(--tool-text); font-size:1.05rem; text-align:right; }
-      details.location-settings { border:1px solid var(--tool-border); border-radius:.45rem; background:var(--tool-surface); padding:.25rem .65rem .65rem; margin:.4rem 0 1rem; }
-      .location-settings summary { cursor:pointer; min-height:44px; display:flex; align-items:center; color:var(--tool-link); font-weight:650; }
-      .location-settings button { min-height:44px; margin:.2rem .3rem .2rem 0; }
-      .section-title { color:var(--tool-text); font-size:1.1rem; margin:.8rem 0 .45rem; }
-      .hourly { display:grid; grid-template-columns:repeat(auto-fit,minmax(11rem,1fr)); gap:.45rem; }
-      .hour { background:var(--tool-surface); border:1px solid var(--tool-border); border-left:3px solid var(--tool-accent); padding:.55rem; font-size:.9rem; }
+      body { max-width:58rem; }
+      .header h1 { margin:.15rem 0 .5rem; }
+      .dashboard-embedded .header { display:none; }
+      .current { margin:0 0 .65rem; padding:.55rem .7rem; background:var(--tool-surface); border-radius:.5rem; }
+      #weather-location { font-weight:700; margin:0; }
+      #location-status,.settings-note,#city-status { color:var(--tool-muted); font-size:.82em; margin:.2rem 0; }
+      #city-status:empty { display:none; }
+      .weather-summary,.weather-details { display:flex; flex-wrap:wrap; align-items:baseline; gap:.15rem .65rem; }
+      #temp { font-size:2em; line-height:1.2; }
+      .weather-details { color:var(--tool-link); font-size:.87em; }
+      .location-settings { margin:.25rem 0 .65rem; }
+      .location-settings summary,#more-hours summary { min-height:44px; color:var(--tool-link); font-weight:650; cursor:pointer; }
+      .location-settings summary { padding:.55rem 0; box-sizing:border-box; }
+      .location-settings button { margin:.25rem .25rem .1rem 0; }
+      .location-form label { display:block; }
+      #hourly-section h2 { margin:.4rem 0 .25rem; }
+      #hourly-section small { color:var(--tool-muted); font-weight:400; }
+      .hourly { display:block; }
+      .hour { display:flex; justify-content:space-between; padding:.35rem .15rem; border-bottom:1px solid var(--tool-border); }
+      .hour-details { display:flex; gap:.85rem; }
       .hour-time { color:var(--tool-link); }
-      .hour-prob { color:var(--tool-muted); }
-      @media(max-width:280px) { body { padding:.4rem; font-size:13px; } .back-btn,.location-settings summary,.location-settings button,#retry-forecast,.location-form input,.location-form button { min-height:29px; } .hourly { grid-template-columns:1fr; } }
-      @media(min-width:281px) and (max-width:340px) { body { padding:.45rem; } .hourly { grid-template-columns:1fr; } }
+      .hour-prob { min-width:3ch; text-align:right; color:var(--tool-muted); }
+      @media(max-width:280px) {
+        html body { padding:.4rem; font-size:13px; }
+        .current { padding:.3rem .45rem; }
+        .location-settings summary,#more-hours summary,.location-settings button,#retry-forecast { min-height:29px; }
+        .location-settings summary { padding:.25rem 0; }
+        .hour { padding:.2rem .1rem; }
+      }
     </style>
 </body>
 </html>

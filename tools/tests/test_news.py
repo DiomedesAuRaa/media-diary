@@ -112,7 +112,8 @@ class NewsTests(unittest.TestCase):
         compact = outputs["news-top-1-compact.html"]
         self.assertEqual(compact.count('<article class="headline"'), 8)
         # The first compact page includes each available source before its second item.
-        first_titles = re.findall(r'<article class="headline"><a [^>]+>(.*?)</a>', compact)
+        first_titles = re.findall(r'<article class="headline"><a [^>]+><span>(.*?)</span>', compact)
+        self.assertIn('<time datetime="2026-10-09">', compact)
         self.assertIn('Headline 1-0', first_titles[:3])
         self.assertIn('Headline 2-0', first_titles[:3])
         self.assertIn('id="news-category"', compact)

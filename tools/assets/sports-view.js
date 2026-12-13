@@ -119,7 +119,10 @@
     selector.replaceChildren(new Option('Favorite teams', 'favorites'), new Option('All leagues', 'all'));
     leagues.forEach(function (league) { selector.append(new Option(league.name, league.name)); });
     selector.value = state.league;
-    if (dateInput) { dateInput.hidden = mode !== 'scores'; dateInput.value = state.date; }
+    if (dateInput) {
+      dateInput.hidden = mode !== 'scores';
+      dateInput.value = state.date;
+    }
     pageLabel.textContent = mode === 'schedule' ? 'Upcoming' : 'Scores';
     updateModeLinks();
   }
@@ -210,11 +213,17 @@
     var active = document.activeElement;
     var wasContent = active && content.contains(active);
     var eventId = wasContent && active.closest && active.closest('[data-event-id]') ? active.closest('[data-event-id]').dataset.eventId : null;
+    var wasGameLink = eventId && active.tagName === 'A';
     var pageDirection = wasContent && active.dataset ? active.dataset.pageControl : null;
     callback();
     if (eventId) {
       var match = Array.from(content.querySelectorAll('[data-event-id]')).find(function (el) { return el.dataset.eventId === eventId; });
-      if (match) match.focus();
+      if (match) {
+        var gameLink = wasGameLink && match.querySelector('.sports-link');
+        (gameLink || match).focus();
+      } else if (wasGameLink) {
+        selector.focus();
+      }
     } else if (pageDirection) {
       focusPager(pageDirection);
     }
@@ -276,6 +285,8 @@
     }
   }
   function loadView(force, silent) {
+    var resetDate = document.getElementById('sports-today');
+    if (resetDate) resetDate.hidden = state.date === today;
     if (!window.SportsData) {
       content.replaceChildren(text('p', 'Sports data is unavailable. Please retry.', 'sports-error'));
       return Promise.resolve();
@@ -366,10 +377,17 @@
       state = routeState(); page = routePage(); buildSelector();
       selector.addEventListener('change', function () { state.league = this.value; page = 0; pushState(); loadView(false); });
       if (mode === 'scores') {
+        var dateToggle = document.getElementById('sports-date-toggle');
+        if (dateToggle) {
+          dateToggle.setAttribute('aria-expanded', String(state.date !== today));
+          dateToggle.addEventListener('click', function () {
+            this.setAttribute('aria-expanded', String(this.getAttribute('aria-expanded') !== 'true'));
+          });
+        }
         dateInput.addEventListener('change', function () { if (!/^\d{4}-\d{2}-\d{2}$/.test(this.value)) return; state.date = this.value; page = 0; pushState(); loadView(false); });
         document.getElementById('sports-prev-day').addEventListener('click', function () { moveDate(-1); });
         document.getElementById('sports-next-day').addEventListener('click', function () { moveDate(1); });
-        document.getElementById('sports-today').addEventListener('click', function () { state.date = today; dateInput.value = today; page = 0; pushState(); loadView(false); });
+        document.getElementById('sports-today').addEventListener('click', function () { state.date = today; dateInput.value = today; page = 0; dateInput.focus(); pushState(); loadView(false); });
       }
       document.getElementById('sports-refresh').addEventListener('click', function () { loadView(true); });
       window.addEventListener('hashchange', restoreState);
