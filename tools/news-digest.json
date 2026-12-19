@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T06:12:21+00:00",
-  "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+  "generatedAt": "2026-12-19T11:57:50+00:00",
+  "lastAttemptAt": "2026-12-19T11:57:50+00:00",
   "provenance": "publisher-rss-headlines",
   "feeds": [
     {
@@ -10,9 +10,24 @@
       "name": "NPR",
       "url": "https://feeds.npr.org/1001/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
+        {
+          "title": "High fuel costs are eating into city budgets, which has a domino effect",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+          "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+          "date": "2026-12-19"
+        },
         {
           "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
           "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
@@ -37,21 +52,6 @@
           "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
           "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
           "date": "2026-12-18"
-        },
-        {
-          "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Remembering artist, writer and filmmaker Frank Miller",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "The organization Charlie Kirk founded looks to a post-Trump future",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
-          "date": "2026-12-18"
         }
       ]
     },
@@ -61,12 +61,17 @@
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "Cambridge chancellor denies misconduct towards students after university investigation",
           "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-19"
         },
         {
@@ -75,34 +80,29 @@
           "date": "2026-12-18"
         },
         {
-          "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
-          "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-19"
-        },
-        {
           "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
           "url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-19"
         },
         {
-          "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-          "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-18"
+          "title": "Three dead in house fire in Londonderry",
+          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-19"
         },
         {
-          "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-18"
+          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-19"
         },
         {
-          "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-18"
+          "title": "The best albums and songs of 2026",
+          "url": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+          "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-19"
         }
       ]
     },
@@ -112,8 +112,8 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -121,8 +121,13 @@
           "date": "2026-12-18"
         },
         {
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-19"
         },
         {
@@ -131,29 +136,24 @@
           "date": "2026-12-19"
         },
         {
-          "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-19"
         },
         {
           "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
           "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-18"
-        },
-        {
-          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-19"
         }
       ]
     },
@@ -163,47 +163,47 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
-          "title": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
-          "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
+          "title": "Why is the world fighting over AI chips?",
+          "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
           "date": "2026-12-19"
         },
         {
-          "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-          "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+          "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
           "date": "2026-12-19"
         },
         {
-          "title": "Hegseth casts himself apart from ‘boring’ conservatives",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
+          "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
           "date": "2026-12-19"
         },
         {
-          "title": "Rubio clears way to deport Somali refugees without permanent residence",
-          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+          "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
           "date": "2026-12-19"
         },
         {
-          "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
-          "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
+          "title": "Proposed $7bn US weapons deal for Israel: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
           "date": "2026-12-19"
         },
         {
-          "title": "Hezbollah supporters launch fireworks toward govt headquarters",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+          "title": "India’s food safety crisis: A growing threat to public health",
+          "url": "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss",
           "date": "2026-12-19"
         },
         {
-          "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
-          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+          "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+          "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
           "date": "2026-12-19"
         },
         {
-          "title": "Bolivian teachers clash with police at rally against education reforms",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+          "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+          "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
           "date": "2026-12-19"
         }
       ]
@@ -214,8 +214,8 @@
       "name": "The Guardian",
       "url": "https://www.theguardian.com/world/rss",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
@@ -243,6 +243,11 @@
           "date": "2026-12-15"
         },
         {
+          "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+          "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+          "date": "2026-12-19"
+        },
+        {
           "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
           "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
           "date": "2026-12-19"
@@ -250,11 +255,6 @@
         {
           "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
           "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-          "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
           "date": "2026-12-18"
         }
       ]
@@ -265,8 +265,8 @@
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
@@ -315,48 +315,48 @@
       "category": "tech",
       "name": "Hacker News",
       "url": "https://hnrss.org/frontpage",
-      "status": "stale",
-      "generatedAt": "2026-12-19T01:14:55+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "status": "ok",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
+        {
+          "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+          "url": "https://news.ycombinator.com/item?id=50962809",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Show HN: ML News – Hacker News for machine learning related content",
+          "url": "https://mlnews.fyi/",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+          "url": "https://opendingo.com/research/2026-11-popular-websites",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Gitlab.com now supports post-quantum SSH keys",
+          "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Ask HN: How can one help improve open models?",
+          "url": "https://news.ycombinator.com/item?id=50960937",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+          "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+          "date": "2026-12-19"
+        },
         {
           "title": "Three bugs in Anthropic's verified Rattle parser",
           "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-          "url": "https://arxiv.org/abs/2612.14168",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-          "url": "https://arxiv.org/abs/2612.28930",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Immich v4.0",
-          "url": "https://immich.app/blog/v4.0.0-release",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "GTA VI Now Playable at 30 FPS on Linux",
-          "url": "https://portwatch-vi.xyz/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Muse Glimmer 1.5",
-          "url": "https://dev.meta.ai/models/muse-glimmer",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-          "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-          "url": "https://subjective.work/blog/piskuit/en.html",
           "date": "2026-12-18"
         }
       ]
@@ -367,8 +367,8 @@
       "name": "Ars Technica",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
@@ -418,8 +418,8 @@
       "name": "The Verge",
       "url": "https://www.theverge.com/rss/index.xml",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
@@ -469,9 +469,34 @@
       "name": "Wired",
       "url": "https://www.wired.com/feed/rss",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
+        {
+          "title": "Best AT&T Plan (2026): From Value to Elite",
+          "url": "https://www.wired.com/story/best-atandt-plan/",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
+          "url": "https://www.wired.com/story/best-sonos-deals-december-2026/",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+          "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+          "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
+          "url": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
+          "date": "2026-12-19"
+        },
         {
           "title": "Vevor Coupon Codes & Discounts for January 2027",
           "url": "https://www.wired.com/story/vevor-promo-code/",
@@ -486,31 +511,6 @@
           "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
           "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
           "date": "2026-12-18"
-        },
-        {
-          "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
-          "url": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-          "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
-          "url": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-          "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "The Best Internet and Cell Phone Bundles (2026)",
-          "url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
-          "date": "2026-12-18"
         }
       ]
     },
@@ -520,8 +520,8 @@
       "name": "MIT Technology Review",
       "url": "https://www.technologyreview.com/stories.rss",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "The Download: Changing Hollywood’s longevity narrative",
@@ -570,49 +570,49 @@
       "category": "sports",
       "name": "ESPN",
       "url": "https://www.espn.com/espn/rss/news",
-      "status": "stale",
-      "generatedAt": "2026-12-18T11:18:32+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "status": "ok",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
-          "title": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
-          "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
-          "date": "2026-12-18"
+          "title": "Breaking down each first-round College Football Playoff game",
+          "url": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
+          "date": "2026-12-19"
         },
         {
-          "title": "Arizona's Lloyd rips revised PCSA, calls international cap 'discrimination'",
-          "url": "https://www.espn.com/college-football/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
-          "date": "2026-12-18"
+          "title": "BYU ends Indiana's title defense, secures date with Georgia in CFP quarters",
+          "url": "https://www.espn.com/college-football/story/_/id/50824248/byu-muzzles-indiana-secures-berth-cfp-quarterfinals",
+          "date": "2026-12-19"
         },
         {
-          "title": "49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue",
-          "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
-          "date": "2026-12-18"
+          "title": "Cignetti rues goal-line disaster on opening drive that sank Indiana's CFP hopes",
+          "url": "https://www.espn.com/college-football/story/_/id/50824999/indiana-curt-cignetti-rues-goal-line-disaster-cfp-loss-byu",
+          "date": "2026-12-19"
         },
         {
-          "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win",
-          "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
-          "date": "2026-12-18"
+          "title": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
+          "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+          "date": "2026-12-19"
         },
         {
-          "title": "Bucs OC supporting Irving as RB says on IG, 'I'm not a football player anymore'",
-          "url": "https://www.espn.com/nfl/story/_/id/50811373/buccaneers-oc-zac-robinson-says-supporting-bucky-irving",
-          "date": "2026-12-18"
+          "title": "Court denies NCAA emergency request; Texas Tech QB Castellanos can play in CFP",
+          "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+          "date": "2026-12-19"
         },
         {
-          "title": "Sources: NBA floats plan for teams to protect full rosters in expansion draft",
-          "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
-          "date": "2026-12-18"
+          "title": "Injury-ravaged Thunder see Mitchell carried off court with apparent leg injury",
+          "url": "https://www.espn.com/nba/story/_/id/50822800/thunder-ajay-mitchell-carried-court-apparent-leg-injury",
+          "date": "2026-12-19"
         },
         {
-          "title": "Michigan's Dickert backs revised bill, hopes he's last coach to bolt in-season",
-          "url": "https://www.espn.com/college-football/story/_/id/50813136/michigan-jake-dickert-hopes-last-coach-bolt-season",
-          "date": "2026-12-18"
+          "title": "Sources: Wake Forest closing in on Fresno State's Entz; announcement imminent",
+          "url": "https://www.espn.com/college-football/story/_/id/50823484/wake-forest-hire-fresno-state-matt-entz-next-coach",
+          "date": "2026-12-19"
         },
         {
-          "title": "Nuggets' Adelman feels sting of Gordon trade: 'Going to miss coaching him'",
-          "url": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
-          "date": "2026-12-18"
+          "title": "Hours after eligibility restored, 'grateful' Clark has best game yet in LSU win",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50822066/lsu-tigers-basketball-skyy-clark-cleared-play-judge-grants-temporary-injunction",
+          "date": "2026-12-19"
         }
       ]
     },
@@ -622,9 +622,24 @@
       "name": "CBS Sports",
       "url": "https://www.cbssports.com/rss/headlines",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
+        {
+          "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026/",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "College Football Playoff 2026 schedule, where to watch: TV channels, stream, times for first-round games",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-schedule-where-to-watch-live-tv-channels-first-round/",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Tennessee vs. Iowa prediction, pick, odds, spread: Two defensive-minded teams meet in first-round CFP clash",
+          "url": "https://www.cbssports.com/college-football/news/tennessee-iowa-prediction-picks-cfp-first-round-2026/",
+          "date": "2026-12-19"
+        },
         {
           "title": "2026 College Football Playoff bracket: Full schedule, scores for 12-team field with dates, times, locations",
           "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/",
@@ -646,23 +661,8 @@
           "date": "2026-12-19"
         },
         {
-          "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
-          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026/",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "Whitecaps' MLS Cup win serves as powerful argument to keep club in Vancouver",
-          "url": "https://www.cbssports.com/soccer/news/whitecaps-mls-cup-win-serves-as-powerful-argument-to-keep-club-in-vancouver/",
-          "date": "2026-12-19"
-        },
-        {
           "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
           "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "Where to watch Iowa vs. Tennessee: College Football Playoff first round live stream, TV, kickoff, predict",
-          "url": "https://www.cbssports.com/college-football/news/iowa-tennessee-prediction-pick-odds-spread-hawkeyes-volunteers-cfp/",
           "date": "2026-12-19"
         }
       ]
@@ -673,37 +673,37 @@
       "name": "Yahoo Sports",
       "url": "https://sports.yahoo.com/rss/",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
-          "title": "Seahawks ace assessment from CBS Sports for Week 14 win over Giants",
-          "url": "https://sports.yahoo.com/nfl/articles/seahawks-ace-assessment-cbs-sports-060634552.html",
+          "title": "Door 'even more closed' on Endrick exit - Mourinho",
+          "url": "https://sports.yahoo.com/soccer/articles/door-even-more-closed-endrick-114602810.html",
           "date": "2026-12-19"
         },
         {
-          "title": "DAILY THREAD | Dec 19, 2026",
-          "url": "https://sports.yahoo.com/soccer/articles/daily-thread-dec-19-2026-060545143.html",
+          "title": "Where do Bills rank in PFF offensive line rankings entering Week 15?",
+          "url": "https://sports.yahoo.com/nfl/articles/where-bills-rank-pff-offensive-114519975.html",
           "date": "2026-12-19"
         },
         {
-          "title": "Barzal scores in overtime to lift the Islanders past the Golden Knights, 3-2",
-          "url": "https://sports.yahoo.com/nhl/articles/barzal-scores-overtime-lift-islanders-060353465.html",
+          "title": "Aaron Glenn credits Jets players for staying healthy in 2026",
+          "url": "https://sports.yahoo.com/nfl/articles/aaron-glenn-credits-jets-players-114512404.html",
           "date": "2026-12-19"
         },
         {
-          "title": "Islanders get much-needed heroics to take thrilling overtime win over Golden Knights",
-          "url": "https://sports.yahoo.com/nhl/articles/islanders-much-needed-heroics-thrilling-060236057.html",
+          "title": "Kentucky Wildcats News: North Carolina Gameday",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/kentucky-wildcats-news-north-carolina-114500168.html",
           "date": "2026-12-19"
         },
         {
-          "title": "Celtics' Brad Stevens, Jayson Tatum share special relationship beyond front office",
-          "url": "https://sports.yahoo.com/nba/articles/celtics-brad-stevens-jayson-tatum-060231082.html",
+          "title": "Mourinho: “If the door to an Endrick exit was closed before, it’s even more closed now”",
+          "url": "https://sports.yahoo.com/soccer/articles/mourinho-door-endrick-exit-closed-114313983.html",
           "date": "2026-12-19"
         },
         {
-          "title": "Luka Dončić and Austin Reaves become first teammates in 5 decades to post back-to-back 35-point games",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-and-austin-reaves-become-first-teammates-in-5-decades-to-post-back-to-back-35-point-games-060125257.html",
+          "title": "Chicago Bears vs. Buffalo Bills: How to watch tonight's NFL game, TV channel, start time, where to stream and more",
+          "url": "https://sports.yahoo.com/nfl/article/chicago-bears-vs-buffalo-bills-how-to-watch-tonights-nfl-game-tv-channel-start-time-where-to-stream-and-more-114200034.html",
           "date": "2026-12-19"
         },
         {
@@ -712,8 +712,8 @@
           "date": "2026-12-19"
         },
         {
-          "title": "How to Watch Bruins vs. Devils Today: Channel, Live Stream & Start Time for NHL Game",
-          "url": "https://sports.yahoo.com/nhl/articles/watch-bruins-vs-devils-today-060001196.html",
+          "title": "Root into the 80s but England lose seventh wicket against South Africa",
+          "url": "https://sports.yahoo.com/cricket/articles/lawrence-falls-england-extend-lead-092310209.html",
           "date": "2026-12-19"
         }
       ]
@@ -724,8 +724,8 @@
       "name": "MarketWatch",
       "url": "https://feeds.marketwatch.com/marketwatch/topstories/",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -775,8 +775,8 @@
       "name": "CNBC",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
@@ -784,9 +784,14 @@
           "date": "2026-12-18"
         },
         {
-          "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-          "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-          "date": "2026-12-18"
+          "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+          "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+          "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+          "date": "2026-12-19"
         },
         {
           "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -794,28 +799,23 @@
           "date": "2026-12-19"
         },
         {
+          "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+          "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+          "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+          "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+          "date": "2026-12-18"
+        },
+        {
           "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
           "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-          "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-          "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
           "date": "2026-12-18"
         }
       ]
@@ -827,7 +827,7 @@
       "url": "https://www.ft.com/rss/home/us",
       "status": "unavailable",
       "generatedAt": null,
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": []
     },
     {
@@ -837,7 +837,7 @@
       "url": "https://www.investopedia.com/feedbuilder/feed/getfeed/?feedName=rss_headline",
       "status": "unavailable",
       "generatedAt": null,
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": []
     },
     {
@@ -846,8 +846,8 @@
       "name": "ScienceDaily",
       "url": "https://www.sciencedaily.com/rss/all.xml",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "Engineers create revolutionary new sound technology that could transform music",
@@ -897,8 +897,8 @@
       "name": "NASA",
       "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
@@ -948,8 +948,8 @@
       "name": "New Scientist",
       "url": "https://www.newscientist.com/feed/home",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "The latest mathpocalypse drop is a new low for responsible scientific disclosure",
@@ -999,8 +999,8 @@
       "name": "Nature",
       "url": "https://www.nature.com/nature.rss",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
@@ -1051,7 +1051,7 @@
       "url": "https://hnrss.org/frontpage?q=kubernetes+OR+terraform+OR+devops+OR+SRE+OR+platform",
       "status": "stale",
       "generatedAt": "2026-12-15T16:44:51+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "HashiCorp HCP Terraform is still down after the weekend",
@@ -1066,8 +1066,8 @@
       "name": "The New Stack",
       "url": "https://thenewstack.io/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
@@ -1117,8 +1117,8 @@
       "name": "DevOps.com",
       "url": "https://devops.com/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "AI Is Rewriting the Financial Services Modernization Playbook",
@@ -1168,8 +1168,8 @@
       "name": "CNCF Blog",
       "url": "https://www.cncf.io/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "Istio PQC Update",
@@ -1219,8 +1219,8 @@
       "name": "SRE Weekly",
       "url": "https://sreweekly.com/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-19T06:12:21+00:00",
-      "lastAttemptAt": "2026-12-19T06:12:21+00:00",
+      "generatedAt": "2026-12-19T11:57:50+00:00",
+      "lastAttemptAt": "2026-12-19T11:57:50+00:00",
       "items": [
         {
           "title": "SRE Weekly Issue #547",
