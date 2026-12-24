@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:47:47+00:00",
-  "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+  "generatedAt": "2026-12-24T19:57:46+00:00",
+  "lastAttemptAt": "2026-12-24T19:57:46+00:00",
   "provenance": "publisher-rss-headlines",
   "feeds": [
     {
@@ -10,9 +10,19 @@
       "name": "NPR",
       "url": "https://feeds.npr.org/1001/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
+        {
+          "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+          "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "date": "2026-12-24"
+        },
         {
           "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
           "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
@@ -29,18 +39,8 @@
           "date": "2026-12-24"
         },
         {
-          "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-          "date": "2026-12-24"
-        },
-        {
           "title": "Listen to NPR's favorite student podcasts from fourth graders",
           "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-          "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
           "date": "2026-12-24"
         },
         {
@@ -49,8 +49,8 @@
           "date": "2026-12-24"
         },
         {
-          "title": "Morning news brief",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+          "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+          "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
           "date": "2026-12-24"
         }
       ]
@@ -61,22 +61,17 @@
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
           "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-24"
         },
         {
           "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
           "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Drone restrictions introduced at over 150 UK defence sites",
-          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-24"
         },
         {
@@ -90,18 +85,23 @@
           "date": "2026-12-24"
         },
         {
-          "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
-          "url": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-24"
         },
         {
-          "title": "Australian mainland set for first white Christmas in 20 years",
-          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+          "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+          "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-24"
         },
         {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "title": "Warning for Christmas Day swims as large waves and high tides forecast",
+          "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Drone restrictions introduced at over 150 UK defence sites",
+          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-24"
         }
       ]
@@ -112,17 +112,12 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
           "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "US and China agree to extend trade truce by six months",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-24"
         },
         {
@@ -131,18 +126,23 @@
           "date": "2026-12-24"
         },
         {
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Belgium's king uses Christmas message to call for end to political crisis",
+          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-24"
+        },
+        {
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-24"
         },
         {
-          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+          "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+          "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-24"
         },
         {
@@ -151,8 +151,8 @@
           "date": "2026-12-24"
         },
         {
-          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+          "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-24"
         }
       ]
@@ -163,47 +163,47 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
-          "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-          "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
+          "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+          "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
           "date": "2026-12-24"
         },
         {
-          "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
+          "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+          "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
           "date": "2026-12-24"
         },
         {
-          "title": "Huge fire rips through hundreds of homes in Cape Town",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
+          "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+          "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
           "date": "2026-12-24"
         },
         {
-          "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-          "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+          "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+          "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
           "date": "2026-12-24"
         },
         {
-          "title": "How advertising and commerce shaped Christmas traditions",
-          "url": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
+          "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+          "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
           "date": "2026-12-24"
         },
         {
-          "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
+          "title": "Yemen’s children take on the burden of feeding families as war rages",
+          "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
           "date": "2026-12-24"
         },
         {
-          "title": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
-          "url": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss",
+          "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+          "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
           "date": "2026-12-24"
         },
         {
-          "title": "Turkiye begins transfer of Russian S-400 missile systems",
-          "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+          "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
           "date": "2026-12-24"
         }
       ]
@@ -214,8 +214,8 @@
       "name": "The Guardian",
       "url": "https://www.theguardian.com/world/rss",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
           "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
@@ -265,9 +265,14 @@
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
+        {
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "date": "2026-12-24"
+        },
         {
           "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
           "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
@@ -302,11 +307,6 @@
           "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
           "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
           "date": "2026-12-23"
-        },
-        {
-          "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-          "date": "2026-12-23"
         }
       ]
     },
@@ -316,27 +316,37 @@
       "name": "Hacker News",
       "url": "https://hnrss.org/frontpage",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
-          "title": "Show HN: BUSE – Block Devices in Userspace",
-          "url": "https://github.com/guilt/buse",
+          "title": "An Ode to Header Files",
+          "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
           "date": "2026-12-24"
         },
         {
-          "title": "OpenAI has banned composing music in Codex",
-          "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+          "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+          "url": "https://github.com/margelo/nitro-ui",
           "date": "2026-12-24"
         },
         {
-          "title": "Meta Glasses Banned in the Netherlands",
-          "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+          "title": "The App Store and the end of software scarcity",
+          "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
           "date": "2026-12-24"
         },
         {
-          "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-          "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+          "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Tell HN: Merry Christmas",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
           "date": "2026-12-24"
         },
         {
@@ -345,18 +355,8 @@
           "date": "2026-12-24"
         },
         {
-          "title": "Sale of Meta glasses banned in the Netherlands",
-          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-          "date": "2026-12-24"
-        },
-        {
           "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
           "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-          "url": "https://mackgrenfell.com/berlin-wall",
           "date": "2026-12-24"
         }
       ]
@@ -367,9 +367,19 @@
       "name": "Ars Technica",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
+        {
+          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "date": "2026-12-24"
+        },
         {
           "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
           "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
@@ -399,16 +409,6 @@
           "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
           "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
           "date": "2026-12-23"
-        },
-        {
-          "title": "Hundreds of papers include randomly generated data",
-          "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-          "date": "2026-12-23"
         }
       ]
     },
@@ -418,9 +418,19 @@
       "name": "The Verge",
       "url": "https://www.theverge.com/rss/index.xml",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
+        {
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+          "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+          "date": "2026-12-24"
+        },
         {
           "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
@@ -450,16 +460,6 @@
           "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
           "date": "2026-12-24"
-        },
-        {
-          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-          "date": "2026-12-23"
         }
       ]
     },
@@ -469,8 +469,8 @@
       "name": "Wired",
       "url": "https://www.wired.com/feed/rss",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
           "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
@@ -520,8 +520,8 @@
       "name": "MIT Technology Review",
       "url": "https://www.technologyreview.com/stories.rss",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
           "title": "AI is giving people an extreme case of future shock",
@@ -572,7 +572,7 @@
       "url": "https://www.espn.com/espn/rss/news",
       "status": "stale",
       "generatedAt": "2026-12-23T13:41:03+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
           "title": "PCSA to clear '22 recruits for fifth NCAA season, help end glut of lawsuits",
@@ -622,47 +622,47 @@
       "name": "CBS Sports",
       "url": "https://www.cbssports.com/rss/headlines",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
-          "title": "A holiday gift idea for every MLB team: Breakout seasons, better health, new ownership and more",
-          "url": "https://www.cbssports.com/mlb/news/mlb-christmas-wish-list-2026/",
+          "title": "Jake Paul vs. Cedric Doumbe odds, picks: Use FanDuel promo code to get $150 bonus bets for Christmas Eve bout",
+          "url": "https://www.cbssports.com/betting/news/jake-paul-cedric-doumbe-odds-picks-use-fanduel-promo-code-to-get-150-bonus-bets-christmas-eve-bout/",
           "date": "2026-12-24"
         },
         {
-          "title": "Who's been naughty, who's been nice? Tom Fornelli hands out presents and coal for the world of sports in 2026",
-          "url": "https://www.cbssports.com/general/news/2026-sports-naughty-nice-list/",
+          "title": "PrizePicks promo code and app review: Play $5, Get $50",
+          "url": "https://www.cbssports.com/betting/news/prizepicks/",
           "date": "2026-12-24"
         },
         {
-          "title": "NFL Christmas betting guide: Best bets, player props, anytime TD scorers for holiday games",
-          "url": "https://www.cbssports.com/nfl/news/nfl-christmas-betting-guide-best-bets-player-props-anytime-td-scorers/",
+          "title": "Jake Paul vs. Cedric Doumbe odds, picks: Use DraftKings promo code for $150 in bonus bets for Christmas Eve",
+          "url": "https://www.cbssports.com/betting/news/jake-paul-cedric-doumbe-odds-picks-use-draftkings-promo-code-150-bonus-bets-christmas-eve/",
           "date": "2026-12-24"
         },
         {
-          "title": "Week 16 NFL odds, lines, totals, spreads for every game, including Texans-Eagles, Bears-Packers, and more",
-          "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-odds-lines-totals-spreads/",
+          "title": "Alex Singleton injury: Broncos LB, NFL's leading tackler out until playoffs after ankle surgery, per report",
+          "url": "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/",
           "date": "2026-12-24"
         },
         {
-          "title": "NFL Week 16 picks: Our experts face off on Texans at Eagles, Packers at Bears, Bills and Broncos and more",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-expert-picks-packers-bears-bills-broncos-more/",
+          "title": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks",
+          "url": "https://www.cbssports.com/nfl/news/nfl-christmas-picks-playoff-clinching-scenarios-week-16-picks/",
           "date": "2026-12-24"
         },
         {
-          "title": "In NFL Week 16, it wouldn't shock me if ... Patriots move up in AFC playoff standings, Carson Beck stands tall",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-16-wouldnt-shock-me-if-patriots-move-up-carson-beck-stands-tall/",
+          "title": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks",
+          "url": "https://www.cbssports.com/",
           "date": "2026-12-24"
         },
         {
-          "title": "NBA DFS, Christmas Day 2026: Top DraftKings, FanDuel daily Fantasy basketball picks include Nikola Jokic",
-          "url": "https://www.cbssports.com/betting/news/nba-dfs-christmas-day-2026-draftkings-fanduel-daily-fantasy-basketball-lineups-picks/",
+          "title": "Texans vs. Eagles prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
+          "url": "https://www.cbssports.com/betting/news/texans-eagles-prediction-odds-time-nfl-week-16-thursday-night-football-picks-tnf-betting-advice/",
           "date": "2026-12-24"
         },
         {
-          "title": "Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets",
-          "url": "https://www.cbssports.com/betting/news/borgata-promo-code/",
+          "title": "Wyoming vs. Tulane odds, prediction, time: 2026 New Mexico Bowl picks from advanced model",
+          "url": "https://www.cbssports.com/betting/news/wyoming-tulane-odds-prediction-time-2026-new-mexico-bowl-picks/",
           "date": "2026-12-24"
         }
       ]
@@ -673,47 +673,47 @@
       "name": "Yahoo Sports",
       "url": "https://sports.yahoo.com/rss/",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
-          "title": "Donte DiVincenzo to return from Achilles injury on Christmas vs. Thunder, marking one of the quickest comebacks in NBA history",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/donte-divincenzo-to-return-from-achilles-injury-on-christmas-vs-thunder-marking-one-of-the-quickest-comebacks-in-nba-history-134032156.html",
+          "title": "Lions OT makes surprise return to practice; RB Pacheco back, too",
+          "url": "https://sports.yahoo.com/nfl/articles/lions-ot-makes-surprise-return-194849501.html",
           "date": "2026-12-24"
         },
         {
-          "title": "NFL playoff picture: Updated AFC, NFC standings after Week 15 of 2026 season",
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-updated-afc-083001651.html",
+          "title": "Jake Paul makes epic Batmobile entrance for Cedric Doumbe fight in Dubai",
+          "url": "https://sports.yahoo.com/boxing/articles/jake-paul-makes-epic-batmobile-194820360.html",
           "date": "2026-12-24"
         },
         {
-          "title": "Tee Higgins, Ja’Marr Chase say nothing seems off with Joe Burrow",
-          "url": "https://sports.yahoo.com/nfl/articles/tee-higgins-ja-marr-chase-133809987.html",
+          "title": "Bijan Robinson injury update puts Falcons RB one step closer to missing first NFL game",
+          "url": "https://sports.yahoo.com/fantasy/articles/bijan-robinson-injury-puts-falcons-194758796.html",
           "date": "2026-12-24"
         },
         {
-          "title": "WWE star Chelsea Green undergoes successful surgery",
-          "url": "https://sports.yahoo.com/wrestling/articles/wwe-star-chelsea-green-undergoes-133804782.html",
+          "title": "‘I never wanted to see them smile and drink champagne ever again.’: Kevin Durant explains why he joined Warriors to beat Cavs",
+          "url": "https://sports.yahoo.com/nba/articles/never-wanted-see-them-smile-194719628.html",
           "date": "2026-12-24"
         },
         {
-          "title": "High stakes & Ritchie subplot in 1872 Cup showdown",
-          "url": "https://sports.yahoo.com/general/articles/high-stakes-ritchie-subplot-1872-133724742.html",
+          "title": "Trevor Lawrence clears concussion protocol, will start for Jaguars in Week 16",
+          "url": "https://sports.yahoo.com/nfl/article/trevor-lawrence-clears-concussion-protocol-will-start-for-jaguars-in-week-16-194551730.html",
           "date": "2026-12-24"
         },
         {
-          "title": "Buccaneers’ Todd Bowles leaves door for Bucky Irving return this season",
-          "url": "https://sports.yahoo.com/nfl/articles/buccaneers-todd-bowles-leaves-door-133648402.html",
+          "title": "Trevor Lawrence clears concussion protocol, set to start vs. Cowboys",
+          "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-clears-concussion-protocol-194518716.html",
           "date": "2026-12-24"
         },
         {
-          "title": "Strasburg tops Newcomerstown to take sole possession of IVC North lead",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/strasburg-tops-newcomerstown-sole-possession-133642269.html",
+          "title": "How to watch the Texans vs. Eagles game without cable",
+          "url": "https://sports.yahoo.com/nfl/articles/watch-texans-vs-eagles-game-194500437.html",
           "date": "2026-12-24"
         },
         {
-          "title": "Roma submit first bid for Dorgu",
-          "url": "https://sports.yahoo.com/soccer/articles/roma-submit-first-bid-dorgu-133600266.html",
+          "title": "Are Jimmy Butler and Moses Moody enough to save Warriors? Trade deadline looms large",
+          "url": "https://sports.yahoo.com/nba/articles/jimmy-butler-moses-moody-enough-194416005.html",
           "date": "2026-12-24"
         }
       ]
@@ -724,27 +724,32 @@
       "name": "MarketWatch",
       "url": "https://feeds.marketwatch.com/marketwatch/topstories/",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
-          "title": "Is it fair to ask a family member for a loan right before Christmas?",
-          "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+          "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+          "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
           "date": "2026-12-24"
         },
         {
-          "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-          "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+          "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+          "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
           "date": "2026-12-24"
         },
         {
-          "title": "I’m the Secret Santa for an unpopular coworker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People?’",
+          "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
           "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
           "date": "2026-12-24"
         },
         {
-          "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-          "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+          "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+          "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+          "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
           "date": "2026-12-24"
         },
         {
@@ -753,18 +758,13 @@
           "date": "2026-12-24"
         },
         {
-          "title": "You could have over $400 in unused perks hiding in your subscriptions",
-          "url": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+          "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+          "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
           "date": "2026-12-24"
         },
         {
-          "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-          "url": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-          "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+          "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+          "url": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
           "date": "2026-12-24"
         }
       ]
@@ -775,8 +775,8 @@
       "name": "CNBC",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
           "title": "Business is booming in the year-round Christmas town",
@@ -786,6 +786,11 @@
         {
           "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
           "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+          "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
           "date": "2026-12-24"
         },
         {
@@ -799,11 +804,6 @@
           "date": "2026-12-23"
         },
         {
-          "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-          "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-          "date": "2026-12-23"
-        },
-        {
           "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
           "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
           "date": "2026-12-23"
@@ -814,8 +814,8 @@
           "date": "2026-12-24"
         },
         {
-          "title": "Republicans are losing faith in the economy under Trump, surveys show",
-          "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+          "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+          "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
           "date": "2026-12-23"
         }
       ]
@@ -827,7 +827,7 @@
       "url": "https://www.ft.com/rss/home/us",
       "status": "unavailable",
       "generatedAt": null,
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": []
     },
     {
@@ -837,7 +837,7 @@
       "url": "https://www.investopedia.com/feedbuilder/feed/getfeed/?feedName=rss_headline",
       "status": "unavailable",
       "generatedAt": null,
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": []
     },
     {
@@ -846,9 +846,14 @@
       "name": "ScienceDaily",
       "url": "https://www.sciencedaily.com/rss/all.xml",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
+        {
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "date": "2026-12-24"
+        },
         {
           "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
           "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
@@ -865,28 +870,23 @@
           "date": "2026-12-22"
         },
         {
+          "title": "Scientists discover a surprisingly human trait in baboons",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+          "date": "2026-12-24"
+        },
+        {
           "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
           "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
           "date": "2026-12-23"
         },
         {
+          "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+          "date": "2026-12-24"
+        },
+        {
           "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
           "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "These 3 common sleep habits may be quietly aging your brain",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
           "date": "2026-12-21"
         }
       ]
@@ -897,8 +897,8 @@
       "name": "NASA",
       "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
           "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
@@ -948,8 +948,8 @@
       "name": "New Scientist",
       "url": "https://www.newscientist.com/feed/home",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
           "title": "We finally know which neurons trigger the release of breast milk",
@@ -999,8 +999,8 @@
       "name": "Nature",
       "url": "https://www.nature.com/nature.rss",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
           "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
@@ -1051,7 +1051,7 @@
       "url": "https://hnrss.org/frontpage?q=kubernetes+OR+terraform+OR+devops+OR+SRE+OR+platform",
       "status": "stale",
       "generatedAt": "2026-12-15T16:44:51+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
           "title": "HashiCorp HCP Terraform is still down after the weekend",
@@ -1066,9 +1066,14 @@
       "name": "The New Stack",
       "url": "https://thenewstack.io/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
+        {
+          "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+          "url": "https://thenewstack.io/fermion-neutrino-2-local/",
+          "date": "2026-12-24"
+        },
         {
           "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
           "url": "https://thenewstack.io/rust-beats-cuda-gpus/",
@@ -1103,11 +1108,6 @@
           "title": "Replit’s AI agents cut billing writes by 77% — but a 5-cent error could have slipped through",
           "url": "https://thenewstack.io/replit-billing-agent-swarms/",
           "date": "2026-12-22"
-        },
-        {
-          "title": "Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027",
-          "url": "https://thenewstack.io/claude-code-antigravity-codex-open-source/",
-          "date": "2026-12-22"
         }
       ]
     },
@@ -1117,9 +1117,19 @@
       "name": "DevOps.com",
       "url": "https://devops.com/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
+        {
+          "title": "Best of 2026: Claude Code Can Now Run Your Desktop",
+          "url": "https://devops.com/best-of-2026-claude-code-can-now-run-your-desktop",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Best of 2026: A Blog Post About COBOL Just Cost IBM $30 Billion. Here’s What Actually Happened.",
+          "url": "https://devops.com/best-of-2026-a-blog-post-about-cobol-just-cost-ibm-30-billion-heres-what-actually-happened",
+          "date": "2026-12-24"
+        },
         {
           "title": "Why Our Server Won’t Let a School Bus Trip Close Early",
           "url": "https://devops.com/why-our-server-wont-let-a-school-bus-trip-close-early",
@@ -1149,16 +1159,6 @@
           "title": "The Hero Engineer Problem: Spotting Lead Burnout Before the Exit",
           "url": "https://devops.com/the-hero-engineer-problem-spotting-lead-burnout-before-the-exit",
           "date": "2026-12-21"
-        },
-        {
-          "title": "Ten Great DevOps Job Opportunities",
-          "url": "https://devops.com/ten-great-devops-job-opportunities-37",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "NVIDIA’s Nemotron Cascade 3 Puts Agentic Coding in a 3B-Active Open Model",
-          "url": "https://devops.com/nvidias-nemotron-cascade-3-puts-agentic-coding-in-a-3b-active-open-model",
-          "date": "2026-12-21"
         }
       ]
     },
@@ -1168,8 +1168,8 @@
       "name": "CNCF Blog",
       "url": "https://www.cncf.io/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
           "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
@@ -1219,8 +1219,8 @@
       "name": "SRE Weekly",
       "url": "https://sreweekly.com/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-24T13:47:47+00:00",
-      "lastAttemptAt": "2026-12-24T13:47:47+00:00",
+      "generatedAt": "2026-12-24T19:57:46+00:00",
+      "lastAttemptAt": "2026-12-24T19:57:46+00:00",
       "items": [
         {
           "title": "SRE Weekly Issue #548",
