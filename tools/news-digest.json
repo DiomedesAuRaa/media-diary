@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T00:11:39+00:00",
-  "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+  "generatedAt": "2026-12-25T05:54:48+00:00",
+  "lastAttemptAt": "2026-12-25T05:54:48+00:00",
   "provenance": "publisher-rss-headlines",
   "feeds": [
     {
@@ -10,9 +10,14 @@
       "name": "NPR",
       "url": "https://feeds.npr.org/1001/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
+        {
+          "title": "California encourages Colorado River states to follow its lead",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+          "date": "2026-12-25"
+        },
         {
           "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
           "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
@@ -47,11 +52,6 @@
           "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
           "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
           "date": "2026-12-24"
-        },
-        {
-          "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-          "date": "2026-12-24"
         }
       ]
     },
@@ -61,18 +61,23 @@
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
-          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-24"
         },
         {
-          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-24"
+          "title": "Royal Family to attend traditional service at Sandringham",
+          "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-25"
         },
         {
           "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
@@ -85,14 +90,9 @@
           "date": "2026-12-25"
         },
         {
-          "title": "Spacewalk disrupted by 'finicky' connector on International Space Station",
-          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-24"
-        },
-        {
           "title": "Storms bring flight chaos and flood warnings to US",
           "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "title": "What it's like to work the Christmas shift - by those on the NHS front line",
@@ -100,7 +100,7 @@
           "date": "2026-12-25"
         },
         {
-          "title": "Exceptionally mild Christmas puts century-old record at risk",
+          "title": "Exceptionally mild weather puts century-old record at risk",
           "url": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-24"
         }
@@ -112,13 +112,13 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
-          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-24"
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-25"
         },
         {
           "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
@@ -126,9 +126,9 @@
           "date": "2026-12-24"
         },
         {
-          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
           "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -151,9 +151,9 @@
           "date": "2026-12-24"
         },
         {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-24"
+          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-25"
         }
       ]
     },
@@ -163,48 +163,48 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
-          "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-          "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-          "date": "2026-12-24"
+          "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+          "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+          "date": "2026-12-25"
         },
         {
-          "title": "Libya’s eastern commander hands military command to son in succession move",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-          "date": "2026-12-24"
+          "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+          "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+          "date": "2026-12-25"
         },
         {
-          "title": "What’s behind the $1 trillion US holiday shopping spree?",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-          "date": "2026-12-24"
+          "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+          "date": "2026-12-25"
         },
         {
-          "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-          "date": "2026-12-24"
+          "title": "Christmas Eve flooding hits California’s Bay Area",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+          "date": "2026-12-25"
         },
         {
-          "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-          "date": "2026-12-24"
+          "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+          "date": "2026-12-25"
         },
         {
-          "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-          "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-          "date": "2026-12-24"
+          "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+          "date": "2026-12-25"
         },
         {
-          "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-          "date": "2026-12-24"
+          "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+          "date": "2026-12-25"
         },
         {
-          "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-          "date": "2026-12-24"
+          "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+          "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+          "date": "2026-12-25"
         }
       ]
     },
@@ -214,8 +214,8 @@
       "name": "The Guardian",
       "url": "https://www.theguardian.com/world/rss",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
@@ -265,8 +265,8 @@
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
@@ -315,9 +315,9 @@
       "category": "tech",
       "name": "Hacker News",
       "url": "https://hnrss.org/frontpage",
-      "status": "ok",
+      "status": "stale",
       "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "Ombrine – a web browser written from scratch in Go",
@@ -367,8 +367,8 @@
       "name": "Ars Technica",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
@@ -418,8 +418,8 @@
       "name": "The Verge",
       "url": "https://www.theverge.com/rss/index.xml",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -469,8 +469,8 @@
       "name": "Wired",
       "url": "https://www.wired.com/feed/rss",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
@@ -520,8 +520,8 @@
       "name": "MIT Technology Review",
       "url": "https://www.technologyreview.com/stories.rss",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "AI is giving people an extreme case of future shock",
@@ -572,7 +572,7 @@
       "url": "https://www.espn.com/espn/rss/news",
       "status": "stale",
       "generatedAt": "2026-12-23T13:41:03+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "PCSA to clear '22 recruits for fifth NCAA season, help end glut of lawsuits",
@@ -622,48 +622,48 @@
       "name": "CBS Sports",
       "url": "https://www.cbssports.com/rss/headlines",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
-          "title": "Texans vs. Eagles odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
-          "url": "https://www.cbssports.com/betting/news/texans-vs-eagles-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets/",
-          "date": "2026-12-24"
+          "title": "Fantasy football rankings Week 16: Dave Richard's start/sit calls give Rhamondre Stevenson a green light",
+          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-2026-week-16-dave-richards-tough-startsit-calls/",
+          "date": "2026-12-25"
         },
         {
-          "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension after ugly standoff, per report",
+          "title": "Fantasy football Week 16 PPR Cheat Sheet: Sean Tucker edges Bijan Robinson as Chuba Hubbard earns elite marks",
+          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-16-ppr-cheat-sheet/",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
           "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Use FanDuel promo code to get $150 in bonus bets on Texans vs. Eagles, NFL Christmas Eve",
-          "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-texans-vs-eagles-nfl-christmas-eve/",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Use DraftKings promo code to get $150 bonus bets for Texans-Eagles, Thursday Night Football, NFL Christmas Eve",
-          "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-texans-eagles-thursday-night-football-nfl-christmas-eve/",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Texans vs. Eagles, Thursday Night Football, NFL Week 16",
-          "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-earn-55-bonus-texans-vs-eagles-thursday-night-football-nfl-week-16/",
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "title": "'Thursday Night Football' prediction, odds, time: Eagles vs. Texans picks from proven expert on 31-19 roll",
-          "url": "https://www.cbssports.com/betting/news/thursday-night-football-prediction-odds-time-spread-eagles-texans-expert-picks-best-bets/",
-          "date": "2026-12-24"
+          "url": "https://www.cbssports.com/betting/news/thursday-night-football-prediction-odds-time-spread-eagles-texans-picks-best-bets/",
+          "date": "2026-12-25"
         },
         {
-          "title": "Zach Charbonnet (concussion) ruled out, Joe Mixon likely to make Seahawks debut on Christmas vs. Rams",
-          "url": "https://www.cbssports.com/nfl/news/zach-charbonnet-concussion-ruled-out-joe-mixon-seahawks-debut-christmas-rams/",
-          "date": "2026-12-24"
+          "title": "Bills vs. Broncos prediction, odds, where to watch: AFC's top seed on the line in Christmas Day showdown",
+          "url": "https://www.cbssports.com/nfl/news/bills-vs-broncos-prediction-odds-where-to-watch-christmas-nfl-schedule/",
+          "date": "2026-12-25"
         },
         {
-          "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Northwestern, Oregon",
-          "url": "https://www.cbssports.com/betting/news/college-football-score-predictions-game-picks-bowl-best-bets-playoff-quarterfinals-2026-27/",
-          "date": "2026-12-24"
+          "title": "Texans vs. Eagles SGP: 'Thursday Night Football' same-game parlay picks, bets, props from SportsLine AI",
+          "url": "https://www.cbssports.com/betting/news/texans-eagles-sgp-thursday-night-football-same-game-parlay-picks-bets-player-props/",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "NFL DFS, Eagles vs. Texans: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
+          "url": "https://www.cbssports.com/betting/news/nfl-dfs-eagles-texans-daily-fantasy-picks-draftkings-fanduel-tnf-lineups-thursday-night-football-contests/",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Texans vs. Eagles prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
+          "url": "https://www.cbssports.com/betting/news/texans-eagles-prediction-odds-time-spread-nfl-week-16-thursday-night-football-picks-tnf-betting-advice/",
+          "date": "2026-12-25"
         }
       ]
     },
@@ -673,17 +673,22 @@
       "name": "Yahoo Sports",
       "url": "https://sports.yahoo.com/rss/",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
-          "title": "Cowboys' CeeDee Lamb says NFL has fined him 'well over $200K' for nitpicky violations",
-          "url": "https://sports.yahoo.com/nfl/articles/cowboys-ceedee-lamb-says-nfl-000449823.html",
+          "title": "Warriors’ Stephen Curry, Draymond Green’s injury statuses for Christmas game",
+          "url": "https://sports.yahoo.com/nba/articles/warriors-stephen-curry-draymond-green-054918968.html",
           "date": "2026-12-25"
         },
         {
-          "title": "Tank Dell will not play in Week 16",
-          "url": "https://sports.yahoo.com/nfl/articles/tank-dell-not-play-week-000330004.html",
+          "title": "Ex-NBA guard Richard Jefferson pulls receipts to debunk Kevin Durant’s ‘pancake’ insult",
+          "url": "https://sports.yahoo.com/nba/articles/ex-nba-guard-richard-jefferson-054756371.html",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "UNLV football’s Kayden McGee joins Bijan Robinson in bowl game history",
+          "url": "https://sports.yahoo.com/college-football/articles/unlv-football-kayden-mcgee-joins-054312850.html",
           "date": "2026-12-25"
         },
         {
@@ -692,28 +697,23 @@
           "date": "2026-12-25"
         },
         {
-          "title": "Never been to a Seahawks game? Neal Khosla wants to hear your story.",
-          "url": "https://sports.yahoo.com/nfl/articles/never-seahawks-game-neal-khosla-000056850.html",
+          "title": "Zach Ertz shut out of catches after needing only 1 to set Eagles' career franchise record with 590",
+          "url": "https://sports.yahoo.com/nfl/articles/zach-ertz-shut-catches-needing-053641847.html",
           "date": "2026-12-25"
         },
         {
-          "title": "Knicks' Christmas wish is to rediscover the team that brought New York an NBA championship",
-          "url": "https://sports.yahoo.com/nba/articles/knicks-christmas-wish-rediscover-team-000036139.html",
+          "title": "Eagles suffer painful loss vs. Texans: QB needs to get benched, coaching staff looked bad",
+          "url": "https://sports.yahoo.com/nfl/articles/eagles-suffer-painful-loss-vs-051632993.html",
           "date": "2026-12-25"
         },
         {
-          "title": "‘Big relief’: KU basketball’s Tre White receives some eligibility news",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/big-relief-ku-basketball-tre-000020343.html",
+          "title": "Bears’ Fan Confidence is High for Packers Week",
+          "url": "https://sports.yahoo.com/nfl/articles/bears-fan-confidence-high-packers-053410382.html",
           "date": "2026-12-25"
         },
         {
-          "title": "Christopher Bell Hasn’t Won the Chili Bowl Since 2019. He’s Still Our 2027 Pick",
-          "url": "https://sports.yahoo.com/nascar/articles/christopher-bell-hasn-t-won-000000392.html",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "Fanatics Sportsbook Promo Code YAHOO26: Get up to $1,000 Matched + Hawaii Bowl Picks",
-          "url": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-get-up-to-1000-matched--hawaii-bowl-picks-000000178.html",
+          "title": "Dismal showing from Xavier Hutchinson",
+          "url": "https://sports.yahoo.com/nfl/articles/dismal-showing-xavier-hutchinson-053320110.html",
           "date": "2026-12-25"
         }
       ]
@@ -724,8 +724,8 @@
       "name": "MarketWatch",
       "url": "https://feeds.marketwatch.com/marketwatch/topstories/",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
@@ -775,17 +775,22 @@
       "name": "CNBC",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
           "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-          "date": "2026-12-24"
+          "date": "2026-12-25"
         },
         {
           "title": "Business is booming in the year-round Christmas town",
           "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+          "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
           "date": "2026-12-24"
         },
         {
@@ -794,9 +799,9 @@
           "date": "2026-12-24"
         },
         {
-          "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-          "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-          "date": "2026-12-24"
+          "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+          "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+          "date": "2026-12-25"
         },
         {
           "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
@@ -812,11 +817,6 @@
           "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
           "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
           "date": "2026-12-24"
-        },
-        {
-          "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-          "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-          "date": "2026-12-23"
         }
       ]
     },
@@ -827,7 +827,7 @@
       "url": "https://www.ft.com/rss/home/us",
       "status": "unavailable",
       "generatedAt": null,
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": []
     },
     {
@@ -837,7 +837,7 @@
       "url": "https://www.investopedia.com/feedbuilder/feed/getfeed/?feedName=rss_headline",
       "status": "unavailable",
       "generatedAt": null,
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": []
     },
     {
@@ -846,8 +846,8 @@
       "name": "ScienceDaily",
       "url": "https://www.sciencedaily.com/rss/all.xml",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
@@ -896,10 +896,15 @@
       "category": "science",
       "name": "NASA",
       "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
-      "status": "stale",
-      "generatedAt": "2026-12-24T19:57:46+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "status": "ok",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
+        {
+          "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "date": "2026-12-25"
+        },
         {
           "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
           "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
@@ -934,11 +939,6 @@
           "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
           "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
           "date": "2026-12-23"
-        },
-        {
-          "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-          "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-          "date": "2026-12-22"
         }
       ]
     },
@@ -948,8 +948,8 @@
       "name": "New Scientist",
       "url": "https://www.newscientist.com/feed/home",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "We finally know which neurons trigger the release of breast milk",
@@ -998,9 +998,9 @@
       "category": "science",
       "name": "Nature",
       "url": "https://www.nature.com/nature.rss",
-      "status": "stale",
-      "generatedAt": "2026-12-24T19:57:46+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "status": "ok",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
@@ -1051,7 +1051,7 @@
       "url": "https://hnrss.org/frontpage?q=kubernetes+OR+terraform+OR+devops+OR+SRE+OR+platform",
       "status": "stale",
       "generatedAt": "2026-12-15T16:44:51+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "HashiCorp HCP Terraform is still down after the weekend",
@@ -1066,8 +1066,8 @@
       "name": "The New Stack",
       "url": "https://thenewstack.io/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
@@ -1117,8 +1117,8 @@
       "name": "DevOps.com",
       "url": "https://devops.com/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "Best of 2026: Claude Code Can Now Run Your Desktop",
@@ -1168,8 +1168,8 @@
       "name": "CNCF Blog",
       "url": "https://www.cncf.io/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "How to build your own DBaaS",
@@ -1219,8 +1219,8 @@
       "name": "SRE Weekly",
       "url": "https://sreweekly.com/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-25T00:11:39+00:00",
-      "lastAttemptAt": "2026-12-25T00:11:39+00:00",
+      "generatedAt": "2026-12-25T05:54:48+00:00",
+      "lastAttemptAt": "2026-12-25T05:54:48+00:00",
       "items": [
         {
           "title": "SRE Weekly Issue #548",
