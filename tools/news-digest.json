@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T01:01:29+00:00",
-  "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+  "generatedAt": "2026-12-28T08:03:20+00:00",
+  "lastAttemptAt": "2026-12-28T08:03:20+00:00",
   "provenance": "publisher-rss-headlines",
   "feeds": [
     {
@@ -10,9 +10,14 @@
       "name": "NPR",
       "url": "https://feeds.npr.org/1001/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
+        {
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "date": "2026-12-28"
+        },
         {
           "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
           "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
@@ -47,11 +52,6 @@
           "title": "The president is now in charge of picking the head of the Copyright Office",
           "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
           "date": "2026-12-27"
-        },
-        {
-          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-          "date": "2026-12-27"
         }
       ]
     },
@@ -61,18 +61,18 @@
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
-          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-27"
+          "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+          "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-28"
         },
         {
           "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
           "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-27"
+          "date": "2026-12-28"
         },
         {
           "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
@@ -80,14 +80,19 @@
           "date": "2026-12-27"
         },
         {
+          "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-28"
+        },
+        {
           "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
           "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-27"
         },
         {
-          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-27"
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-28"
         },
         {
           "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
@@ -95,14 +100,9 @@
           "date": "2026-12-27"
         },
         {
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
-          "url": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-27"
+          "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+          "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-28"
         }
       ]
     },
@@ -112,22 +112,37 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
-          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-27"
         },
         {
           "title": "Serbia's student-led movement declares victory in presidential election",
           "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-27"
+          "date": "2026-12-28"
         },
         {
-          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-27"
         },
         {
@@ -139,21 +154,6 @@
           "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
           "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-27"
-        },
-        {
-          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Historic Paris BHV department store closes after 170 years",
-          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-27"
         }
       ]
     },
@@ -163,48 +163,48 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
-          "title": "Serbia’s Saicic set to win presidential vote",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+          "title": "Why Netanyahu needs chaos",
+          "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
           "date": "2026-12-28"
         },
         {
-          "title": "After France, who will shape the Sahel?",
-          "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+          "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
           "date": "2026-12-28"
         },
         {
-          "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-          "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+          "title": "US strikes Cuba live: Trump announces Havana port attack",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
           "date": "2026-12-28"
         },
         {
-          "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+          "title": "Trump says US launched strike against Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
           "date": "2026-12-28"
         },
         {
-          "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+          "title": "Israeli air strike interrupts live report in eastern Lebanon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
           "date": "2026-12-28"
         },
         {
-          "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-          "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-          "date": "2026-12-27"
+          "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+          "date": "2026-12-28"
         },
         {
-          "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-          "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
-          "date": "2026-12-27"
+          "title": "Glimmer of hope for Manchester United amid fan protests",
+          "url": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
+          "date": "2026-12-28"
         },
         {
-          "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
-          "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
-          "date": "2026-12-27"
+          "title": "2026 was the year of protest; 2027 can be the year of solutions",
+          "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
+          "date": "2026-12-28"
         }
       ]
     },
@@ -214,9 +214,14 @@
       "name": "The Guardian",
       "url": "https://www.theguardian.com/world/rss",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
+        {
+          "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+          "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+          "date": "2026-12-28"
+        },
         {
           "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
           "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
@@ -235,11 +240,6 @@
         {
           "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
           "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-          "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
           "date": "2026-12-23"
         },
         {
@@ -265,9 +265,14 @@
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
+        {
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "date": "2026-12-28"
+        },
         {
           "title": "Indian nun who accused a bishop of rape launches a clothing brand",
           "url": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
@@ -302,11 +307,6 @@
           "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
           "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
           "date": "2026-12-27"
-        },
-        {
-          "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
-          "date": "2026-12-26"
         }
       ]
     },
@@ -315,49 +315,49 @@
       "category": "tech",
       "name": "Hacker News",
       "url": "https://hnrss.org/frontpage",
-      "status": "stale",
-      "generatedAt": "2026-12-27T20:38:37+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "status": "ok",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
-          "title": "The anime girl blocking bots from websites",
-          "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-          "date": "2026-12-27"
+          "title": "US Launches Strike on Cuba",
+          "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+          "date": "2026-12-28"
         },
         {
-          "title": "AI debt insurance cost surges to record level",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-          "date": "2026-12-27"
+          "title": "Do we need a cloud for small software?",
+          "url": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
+          "date": "2026-12-28"
         },
         {
-          "title": "Things AI won't do in 2027",
-          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-          "date": "2026-12-27"
+          "title": "FM Radio Cartridge for Game Boy",
+          "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+          "date": "2026-12-28"
         },
         {
-          "title": "New stool test detects 90% of colorectal cancer cases",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-          "date": "2026-12-27"
+          "title": "Time for Anthropic to Build the Tower",
+          "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+          "date": "2026-12-28"
         },
         {
-          "title": "Windows 3.1 source code leaked",
-          "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-          "date": "2026-12-27"
+          "title": "University of Arizona Systems Down After Cybersecurity Incident",
+          "url": "https://it.arizona.edu/incident",
+          "date": "2026-12-28"
         },
         {
-          "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-          "url": "http://chunkofcoal.com/posts/gpu-json/",
-          "date": "2026-12-27"
+          "title": "Show HN: Multiplayer ADE for Teams Alignment",
+          "url": "https://chord.xerus.ai",
+          "date": "2026-12-28"
         },
         {
-          "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
-          "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
-          "date": "2026-12-27"
+          "title": "Writing Leads to Thinking",
+          "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+          "date": "2026-12-28"
         },
         {
-          "title": "Model_Citizens: 40th Chaos Communication Congress",
-          "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-          "date": "2026-12-27"
+          "title": "My Little Software Factory",
+          "url": "https://obryant.dev/p/little-software-factory/",
+          "date": "2026-12-28"
         }
       ]
     },
@@ -367,8 +367,8 @@
       "name": "Ars Technica",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
           "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -418,8 +418,8 @@
       "name": "The Verge",
       "url": "https://www.theverge.com/rss/index.xml",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
           "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
@@ -469,8 +469,8 @@
       "name": "Wired",
       "url": "https://www.wired.com/feed/rss",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
           "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
@@ -520,8 +520,8 @@
       "name": "MIT Technology Review",
       "url": "https://www.technologyreview.com/stories.rss",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
           "title": "Tiny trackers are unlocking the lives of insects",
@@ -572,7 +572,7 @@
       "url": "https://www.espn.com/espn/rss/news",
       "status": "stale",
       "generatedAt": "2026-12-27T08:46:36+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
           "title": "Big questions, takeaways from Saturday's NFL games: Can Commanders make playoffs?",
@@ -622,9 +622,24 @@
       "name": "CBS Sports",
       "url": "https://www.cbssports.com/rss/headlines",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
+        {
+          "title": "NFL Week 16 grades for every game: Patriots fail embarrassingly, Seahawks score 'A-' on Christmas",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
+          "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "NFL Week 16 overreactions: Are the Chiefs back? Vikings will be one-and-done in playoffs?",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-16-overreactions-2026-chiefs-afc-standings-vikings/",
+          "date": "2026-12-28"
+        },
         {
           "title": "Use DraftKings promo code to get $150 bonus bets for Cowboys-Jaguars, NFL Week 16 Sunday Night Football",
           "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-jaguars-nfl-week-16-sunday-night-football/",
@@ -649,21 +664,6 @@
           "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
           "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-after-week-16-dolphins-top-overall-pick/",
           "date": "2026-12-28"
-        },
-        {
-          "title": "'Sunday Night Football' odds, prediction, time: Cowboys vs. Jaguars picks by expert on 29-19 roll",
-          "url": "https://www.cbssports.com/betting/news/sunday-night-football-odds-prediction-time-cowboys-jaguars-expert-picks-snf-best-bets/",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Steelers' frustration boils over: D.K. Metcalf calls out play calling, T.J. Watt says 'Clearly nothing worked'",
-          "url": "https://www.cbssports.com/nfl/news/steelers-frustration-d-k-metcalf-play-calling-t-j-watt-mccarthy/",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "NFL DFS, Cowboys vs. Jaguars: Daily Fantasy picks, lineups, advice for 'Sunday Night Football'",
-          "url": "https://www.cbssports.com/betting/news/nfl-dfs-cowboys-jaguars-daily-fantasy-picks-snf-lineup-advice-sunday-night-football/",
-          "date": "2026-12-28"
         }
       ]
     },
@@ -673,47 +673,47 @@
       "name": "Yahoo Sports",
       "url": "https://sports.yahoo.com/rss/",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
-          "title": "Sherdog’s 2026 Mr. All-Violence",
-          "url": "https://sports.yahoo.com/mma/articles/sherdog-2026-mr-violence-005712239.html",
+          "title": "“Dude’s Already Checked Out,” “Looks Defeated”: NFL Fans React to Dak Prescott Arriving Dressed Like “He’s About To Throw 3 INTs” for SNF Game",
+          "url": "https://sports.yahoo.com/nfl/articles/dude-already-checked-looks-defeated-075435195.html",
           "date": "2026-12-28"
         },
         {
-          "title": "Rangers beat the Blues 4-2 for second straight win after 3-game losing streak",
-          "url": "https://sports.yahoo.com/nhl/articles/rangers-beat-blues-4-2-005544524.html",
+          "title": "Elliss Injury Exposes Patriots Linebacker Depth Crisis",
+          "url": "https://sports.yahoo.com/nfl/articles/elliss-injury-exposes-patriots-linebacker-075317676.html",
           "date": "2026-12-28"
         },
         {
-          "title": "“He Is a Stain to the Sport at Quarterback”: Ex-Steelers DT Urges Anthony Richardson To Switch Positions After 5 Turnover Game vs. Bengals",
-          "url": "https://sports.yahoo.com/nfl/articles/stain-sport-quarterback-ex-steelers-005305662.html",
+          "title": "Giants Running Back Split Defies Coach’s Claim Of Equal Work",
+          "url": "https://sports.yahoo.com/nfl/articles/giants-running-back-split-defies-075306944.html",
           "date": "2026-12-28"
         },
         {
-          "title": "Bruins vs. Devils Score, Live Updates, Highlights From NHL Game",
-          "url": "https://sports.yahoo.com/nhl/articles/bruins-vs-devils-score-live-230001128.html",
+          "title": "Bears’ Simmons Slams Fans After Dangerous Home Visit",
+          "url": "https://sports.yahoo.com/nfl/articles/bears-simmons-slams-fans-dangerous-075206164.html",
           "date": "2026-12-28"
         },
         {
-          "title": "Chiefs stifle NFL’s top-scoring offense, beat 49ers 20-9 behind Mahomes",
-          "url": "https://sports.yahoo.com/nfl/articles/chiefs-stifle-nfl-top-scoring-004949319.html",
+          "title": "Xabi Alonso praises ‘serious, very professional’ Chelsea performance against Coventry City",
+          "url": "https://sports.yahoo.com/soccer/articles/xabi-alonso-praises-serious-very-074947003.html",
           "date": "2026-12-28"
         },
         {
-          "title": "Mikel Brown Jr.’s clutch heroics during breakout stretch draw praise from Nets teammates",
-          "url": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-clutch-heroics-004901244.html",
+          "title": "More struggles for Javonte Williams",
+          "url": "https://sports.yahoo.com/nfl/articles/more-struggles-javonte-williams-074637555.html",
           "date": "2026-12-28"
         },
         {
-          "title": "Chris Olave extends touchdown streak in Week 16",
-          "url": "https://sports.yahoo.com/nfl/articles/chris-olave-extends-touchdown-streak-004835693.html",
+          "title": "“Just Disgusting”; “Unbelievable” – Tennis Fans Call Out Six Kings Slam Broadcast On Netflix After Stream Delay For Musetti vs Medvedev Opener",
+          "url": "https://sports.yahoo.com/tennis/articles/just-disgusting-unbelievable-tennis-fans-074429774.html",
           "date": "2026-12-28"
         },
         {
-          "title": "The Cowboys Have Completely Lost Their Defensive Identity",
-          "url": "https://sports.yahoo.com/nfl/articles/cowboys-completely-lost-defensive-identity-004750008.html",
+          "title": "Tom Brady’s Bryce Young prediction proves prophetic as Panthers win again",
+          "url": "https://sports.yahoo.com/nfl/articles/tom-brady-bryce-young-prediction-074223313.html",
           "date": "2026-12-28"
         }
       ]
@@ -724,9 +724,14 @@
       "name": "MarketWatch",
       "url": "https://feeds.marketwatch.com/marketwatch/topstories/",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
+        {
+          "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+          "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+          "date": "2026-12-28"
+        },
         {
           "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
           "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -761,11 +766,6 @@
           "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
           "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
           "date": "2026-12-27"
-        },
-        {
-          "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-          "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-          "date": "2026-12-27"
         }
       ]
     },
@@ -775,13 +775,28 @@
       "name": "CNBC",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
-          "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-          "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-          "date": "2026-12-27"
+          "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+          "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+          "date": "2026-12-28"
         },
         {
           "title": "Trump says he will let export-control bill become law without his signature",
@@ -796,27 +811,12 @@
         {
           "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
           "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-          "date": "2026-12-27"
+          "date": "2026-12-28"
         },
         {
-          "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-          "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Buffett's children remain in control at Berkshire... for now",
-          "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+          "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+          "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
           "date": "2026-12-26"
-        },
-        {
-          "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-          "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Japan’s megabanks are betting billions on India’s credit boom",
-          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-          "date": "2026-12-23"
         }
       ]
     },
@@ -827,7 +827,7 @@
       "url": "https://www.ft.com/rss/home/us",
       "status": "unavailable",
       "generatedAt": null,
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": []
     },
     {
@@ -837,7 +837,7 @@
       "url": "https://www.investopedia.com/feedbuilder/feed/getfeed/?feedName=rss_headline",
       "status": "unavailable",
       "generatedAt": null,
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": []
     },
     {
@@ -846,8 +846,8 @@
       "name": "ScienceDaily",
       "url": "https://www.sciencedaily.com/rss/all.xml",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
           "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
@@ -897,9 +897,19 @@
       "name": "NASA",
       "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
+        {
+          "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Counting Down to 2027: Four",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+          "date": "2026-12-28"
+        },
         {
           "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
           "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
@@ -929,16 +939,6 @@
           "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
           "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
           "date": "2026-12-23"
-        },
-        {
-          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-          "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-          "date": "2026-12-23"
         }
       ]
     },
@@ -948,9 +948,14 @@
       "name": "New Scientist",
       "url": "https://www.newscientist.com/feed/home",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
+        {
+          "title": "Landmark approvals of psychedelic drugs expected in 2027",
+          "url": "https://www.newscientist.com/article/2604152-landmark-approvals-of-psychedelic-drugs-expected-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "date": "2026-12-28"
+        },
         {
           "title": "John Scalzi chooses his favourite science-fiction novel",
           "url": "https://www.newscientist.com/article/2604765-john-scalzi-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
@@ -985,11 +990,6 @@
           "title": "Tade Thompson chooses his favourite science-fiction novel",
           "url": "https://www.newscientist.com/article/2604752-tade-thompson-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
           "date": "2026-12-23"
-        },
-        {
-          "title": "Batteries will soon be providing much of the power you use at home",
-          "url": "https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "date": "2026-12-23"
         }
       ]
     },
@@ -1000,7 +1000,7 @@
       "url": "https://www.nature.com/nature.rss",
       "status": "stale",
       "generatedAt": "2026-12-25T05:54:48+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
           "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
@@ -1051,7 +1051,7 @@
       "url": "https://hnrss.org/frontpage?q=kubernetes+OR+terraform+OR+devops+OR+SRE+OR+platform",
       "status": "stale",
       "generatedAt": "2026-12-26T21:45:05+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
           "title": "We are investigating a security incident affecting the Gem platform",
@@ -1066,8 +1066,8 @@
       "name": "The New Stack",
       "url": "https://thenewstack.io/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
           "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
@@ -1117,8 +1117,8 @@
       "name": "DevOps.com",
       "url": "https://devops.com/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
           "title": "Best of 2026: SpaceXAI’s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing",
@@ -1168,8 +1168,8 @@
       "name": "CNCF Blog",
       "url": "https://www.cncf.io/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
         {
           "title": "When can you retire a signing algorithm?",
@@ -1219,9 +1219,14 @@
       "name": "SRE Weekly",
       "url": "https://sreweekly.com/feed/",
       "status": "ok",
-      "generatedAt": "2026-12-28T01:01:29+00:00",
-      "lastAttemptAt": "2026-12-28T01:01:29+00:00",
+      "generatedAt": "2026-12-28T08:03:20+00:00",
+      "lastAttemptAt": "2026-12-28T08:03:20+00:00",
       "items": [
+        {
+          "title": "SRE Weekly Issue #549",
+          "url": "https://sreweekly.com/sre-weekly-issue-549/",
+          "date": "2026-12-28"
+        },
         {
           "title": "SRE Weekly Issue #548",
           "url": "https://sreweekly.com/sre-weekly-issue-548/",
@@ -1241,11 +1246,6 @@
           "title": "SRE Weekly Issue #545",
           "url": "https://sreweekly.com/sre-weekly-issue-545/",
           "date": "2026-11-30"
-        },
-        {
-          "title": "SRE Weekly Issue #544",
-          "url": "https://sreweekly.com/sre-weekly-issue-544/",
-          "date": "2026-11-23"
         }
       ]
     }
