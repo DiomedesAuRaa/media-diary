@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T03:26:15+00:00",
-  "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+  "generatedAt": "2027-01-02T11:25:08+00:00",
+  "lastAttemptAt": "2027-01-02T11:25:08+00:00",
   "provenance": "publisher-rss-headlines",
   "feeds": [
     {
@@ -10,9 +10,24 @@
       "name": "NPR",
       "url": "https://feeds.npr.org/1001/rss.xml",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
+        {
+          "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "What to do if you're having trouble getting your estrogen patch",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+          "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+          "date": "2027-01-02"
+        },
         {
           "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
@@ -37,21 +52,6 @@
           "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
           "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
           "date": "2027-01-01"
-        },
-        {
-          "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-          "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-          "date": "2027-01-01"
-        },
-        {
-          "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-          "date": "2027-01-01"
-        },
-        {
-          "title": "New year, new chapter",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-          "date": "2027-01-01"
         }
       ]
     },
@@ -61,17 +61,27 @@
       "name": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/rss.xml",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
-          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-          "date": "2027-01-01"
+          "title": "Watch: Why have the US and Israel launched fresh strikes on Iran?",
+          "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+          "date": "2027-01-02"
         },
         {
-          "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
-          "url": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Middle East conflict could tip world closer to recession, economist warns",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
           "date": "2027-01-02"
         },
         {
@@ -80,29 +90,19 @@
           "date": "2027-01-02"
         },
         {
-          "title": "Energy bills rise for millions as price cap jumps by 26%",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-          "date": "2027-01-01"
+          "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+          "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+          "date": "2027-01-02"
         },
         {
-          "title": "Inside the Havana shipyard targeted by US strikes",
-          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-          "date": "2027-01-01"
+          "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+          "url": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+          "date": "2027-01-02"
         },
         {
-          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-          "date": "2027-01-01"
-        },
-        {
-          "title": "Nigel Farage marries long-term partner Laure Ferrari",
-          "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
-          "date": "2027-01-01"
-        },
-        {
-          "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
-          "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
-          "date": "2027-01-01"
+          "title": "I kept my new year's resolution all year - here's how I did it",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o?at_medium=RSS&at_campaign=rss",
+          "date": "2027-01-02"
         }
       ]
     },
@@ -112,18 +112,23 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
-          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-          "date": "2027-01-01"
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "date": "2027-01-02"
         },
         {
-          "title": "Inside Havana shipyard targeted by US strikes",
-          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-          "date": "2027-01-01"
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+          "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+          "date": "2027-01-02"
         },
         {
           "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -136,24 +141,19 @@
           "date": "2027-01-01"
         },
         {
-          "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-          "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+          "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+          "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
           "date": "2027-01-01"
         },
         {
-          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-          "date": "2027-01-01"
-        },
-        {
-          "title": "In pictures: World rings in new year with spectacular celebrations",
-          "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-          "date": "2027-01-01"
-        },
-        {
-          "title": "Truck explosion in New York City injures eight people",
-          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-          "date": "2027-01-01"
+          "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+          "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+          "date": "2027-01-02"
         }
       ]
     },
@@ -163,47 +163,47 @@
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
-          "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+          "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+          "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
           "date": "2027-01-02"
         },
         {
-          "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-          "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+          "title": "As US, Israel resume strikes on Iran, what happens next?",
+          "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
           "date": "2027-01-02"
         },
         {
-          "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-          "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+          "title": "Colombia’s president says strike on drug trafficking group kills 31",
+          "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
           "date": "2027-01-02"
         },
         {
-          "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+          "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+          "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
           "date": "2027-01-02"
         },
         {
-          "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+          "title": "Brighton vs Manchester United LIVE: Premier League",
+          "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
           "date": "2027-01-02"
         },
         {
-          "title": "California hit by flash floods on New Year’s Day",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+          "title": "Iran pledges military response after new US-Israel attacks on key officials",
+          "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
           "date": "2027-01-02"
         },
         {
-          "title": "Uganda’s Mount Elgon families fight to keep their land",
-          "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+          "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+          "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
           "date": "2027-01-02"
         },
         {
-          "title": "Explosions reported in Tel Aviv and Jerusalem",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+          "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
           "date": "2027-01-02"
         }
       ]
@@ -214,8 +214,8 @@
       "name": "The Guardian",
       "url": "https://www.theguardian.com/world/rss",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
           "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
@@ -243,6 +243,11 @@
           "date": "2026-12-28"
         },
         {
+          "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+          "date": "2027-01-02"
+        },
+        {
           "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
           "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
           "date": "2027-01-02"
@@ -250,11 +255,6 @@
         {
           "title": "London offers ‘message of togetherness’ as world welcomes in new year",
           "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-          "date": "2027-01-01"
-        },
-        {
-          "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
-          "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
           "date": "2027-01-01"
         }
       ]
@@ -265,9 +265,14 @@
       "name": "NPR World",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
+        {
+          "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+          "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+          "date": "2027-01-02"
+        },
         {
           "title": "The U.S. and Israel have launched new strikes against Iran",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
@@ -302,11 +307,6 @@
           "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
           "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
           "date": "2026-12-31"
-        },
-        {
-          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-          "date": "2026-12-31"
         }
       ]
     },
@@ -316,9 +316,39 @@
       "name": "Hacker News",
       "url": "https://hnrss.org/frontpage",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
+        {
+          "title": "Universities are dead. You just haven't noticed yet",
+          "url": "https://dusted.codes/universities-are-already-dead",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+          "url": "https://font.subf.dev/?v=8",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Blood language: More sweat and tears than proper benchmarking",
+          "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+          "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "StarCraft Ghost Full Game Restored (Mostly)",
+          "url": "https://ghost.hack.build",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Stewart Brand has died",
+          "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+          "date": "2027-01-02"
+        },
         {
           "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
           "url": "https://www.petervijeh.com/projects/iran-strike",
@@ -328,36 +358,6 @@
           "title": "2026 in LLMs: The year of tools in a loop",
           "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
           "date": "2027-01-02"
-        },
-        {
-          "title": "OpenAudible has been discontinued",
-          "url": "https://openaudible.org/",
-          "date": "2027-01-02"
-        },
-        {
-          "title": "Outperforming Rust's HashMap with 300 Lines of C",
-          "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
-          "date": "2027-01-01"
-        },
-        {
-          "title": "Is there anything left in the dream of cold fusion?",
-          "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
-          "date": "2027-01-01"
-        },
-        {
-          "title": "Weirdstuff Warehouse Reopens",
-          "url": "https://weirdstuff.com/",
-          "date": "2027-01-01"
-        },
-        {
-          "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-          "url": "https://www.heliosinc.ai/engineer",
-          "date": "2027-01-01"
-        },
-        {
-          "title": "Detecting speech without AI in just 18 KiB of C",
-          "url": "https://arxiv.org/abs/2612.49265",
-          "date": "2027-01-01"
         }
       ]
     },
@@ -367,8 +367,8 @@
       "name": "Ars Technica",
       "url": "https://feeds.arstechnica.com/arstechnica/index",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
           "title": "Exotic quantum vortexes can be modeled with soap bubbles",
@@ -418,8 +418,8 @@
       "name": "The Verge",
       "url": "https://www.theverge.com/rss/index.xml",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
           "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -469,48 +469,48 @@
       "name": "Wired",
       "url": "https://www.wired.com/feed/rss",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
-          "title": "Hyte Y50 Review: A PC Case With Endless Aura",
-          "url": "https://www.wired.com/review/hyte-y50/",
-          "date": "2027-01-01"
+          "title": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
+          "url": "https://www.wired.com/gallery/the-best-juicer-2027/",
+          "date": "2027-01-02"
         },
         {
-          "title": "Best Humidifier for Home, Travel & More (2026)",
-          "url": "https://www.wired.com/story/best-humidifiers/",
-          "date": "2027-01-01"
+          "title": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
+          "url": "https://www.wired.com/story/best-laptops/",
+          "date": "2027-01-02"
         },
         {
-          "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
-          "url": "https://www.wired.com/story/best-portable-blenders-2027/",
-          "date": "2027-01-01"
+          "title": "Meet the Veterinarians Fighting the Illegal Wildlife Trade",
+          "url": "https://www.wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade/",
+          "date": "2027-01-02"
         },
         {
-          "title": "The 17 Best EVs Coming in 2027",
-          "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
-          "date": "2027-01-01"
+          "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+          "date": "2027-01-02"
         },
         {
-          "title": "How to Start (and Keep) a Healthy Habit (2027)",
-          "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
-          "date": "2027-01-01"
+          "title": "Nike Promo Codes and Discounts: 30% for January 2027",
+          "url": "https://www.wired.com/story/nike-promo-code/",
+          "date": "2027-01-02"
         },
         {
-          "title": "Columbia Promo Codes: 15% Off | January 2027",
-          "url": "https://www.wired.com/story/columbia-promo-code/",
-          "date": "2027-01-01"
+          "title": "Udemy Coupon Codes: 20% Off January 2027",
+          "url": "https://www.wired.com/story/udemy-promo-code/",
+          "date": "2027-01-02"
         },
         {
-          "title": "Peacock Promo Codes: 40% Off January 2027",
-          "url": "https://www.wired.com/story/peacock-promo-code/",
-          "date": "2027-01-01"
+          "title": "Lenovo Coupon Codes: 15% Off in January 2027",
+          "url": "https://www.wired.com/story/lenovo-coupon-code/",
+          "date": "2027-01-02"
         },
         {
-          "title": "Google Workspace Promo Codes: 14% Off for January 2027",
-          "url": "https://www.wired.com/story/google-workspace-promo-code/",
-          "date": "2027-01-01"
+          "title": "Nomad Goods Promo Codes: Get 25% Off in January 2027",
+          "url": "https://www.wired.com/story/nomad-discount-code/",
+          "date": "2027-01-02"
         }
       ]
     },
@@ -520,8 +520,8 @@
       "name": "MIT Technology Review",
       "url": "https://www.technologyreview.com/stories.rss",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
           "title": "Until breathing feels good",
@@ -572,7 +572,7 @@
       "url": "https://www.espn.com/espn/rss/news",
       "status": "stale",
       "generatedAt": "2026-12-31T02:37:22+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
           "title": "Follow live: Utah, Miami battling in CFP quarterfinal",
@@ -622,9 +622,29 @@
       "name": "CBS Sports",
       "url": "https://www.cbssports.com/rss/headlines",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
+        {
+          "title": "Michigan State vs. Nebraska prediction, pick, odds, spread: Matchups to know in marquee Big Ten matchup",
+          "url": "https://www.cbssports.com/college-basketball/news/michigan-state-nebraska-prediction-pick-odds-spread-matchups/",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Kansas vs. West Virginia prediction, pick, odds, spread: No. 12 Jayhawks face Mountaineers in Big 12 opener",
+          "url": "https://www.cbssports.com/college-basketball/news/kansas-west-virginia-prediction-pick-odds-spread-where-to-watch/",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "The king didn't miss: Georgia handled BYU without it's 'A' game, and that's bad for the rest of the CFP field",
+          "url": "https://www.cbssports.com/college-football/news/georgia-byu-a-game-cfp-field/",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Week 17 injury report: 49ers' Christian McCaffrey ruled out with kidney injury, Rams' Myles Garrett also out",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injury-report-inactives-49ers-christian-mccaffrey-myles-garrett/",
+          "date": "2027-01-02"
+        },
         {
           "title": "Georgia star DT Elijah Griffin feared to have suffered season-ending injury in CFP win over BYU, per report",
           "url": "https://www.cbssports.com/college-football/news/elijah-griffin-injury-update-georgia-lower-body-season-ending/",
@@ -644,26 +664,6 @@
           "title": "College Football Playoff schedule: Bracket, scores, games, times, locations for 2026-27 CFP quarterfinals",
           "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/",
           "date": "2027-01-02"
-        },
-        {
-          "title": "Kirk Ferentz didn't need validation, but Iowa's CFP run proved his timeless formula still works",
-          "url": "https://www.cbssports.com/college-football/news/kirk-ferentz-iowa-cfp-run-timeless-formula-still-works/",
-          "date": "2027-01-02"
-        },
-        {
-          "title": "What's next for BYU? Cougars must develop Bear Bachmeier, retain star WR to continue title pursuit in 2027",
-          "url": "https://www.cbssports.com/college-football/news/byu-whats-next-college-football-playoff-loss-georgia/",
-          "date": "2027-01-02"
-        },
-        {
-          "title": "Chiefs vs. Chargers prediction, odds, time: NFL Week 17 Saturday night picks from proven model",
-          "url": "https://www.cbssports.com/betting/news/chiefs-chargers-prediction-odds-game-time-2027-nfl-week-17-saturday-picks/",
-          "date": "2027-01-02"
-        },
-        {
-          "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-          "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-          "date": "2027-01-02"
         }
       ]
     },
@@ -673,47 +673,47 @@
       "name": "Yahoo Sports",
       "url": "https://sports.yahoo.com/rss/",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
-          "title": "The Lakers announced Friday that their game against the Chicago Bulls on Saturday will still be produced and distributed by Spectrum SportsNet, with no expected changes to their broadcasting schedule.",
-          "url": "https://sports.yahoo.com/nba/articles/lakers-announced-friday-game-against-031423424.html",
+          "title": "Liverpool winger discharged from hospital following terrifying heart scare during Sheffield Wednesday clash",
+          "url": "https://sports.yahoo.com/college-sports/articles/liverpool-winger-discharged-hospital-following-111934008.html",
           "date": "2027-01-02"
         },
         {
-          "title": "Murray-Boyles scores career-high 28, Raptors beat Clippers 130-95 for first 3-game winning streak",
-          "url": "https://sports.yahoo.com/nba/articles/murray-boyles-scores-career-high-031247308.html",
+          "title": "Where to watch Michigan hockey vs. U.S. NTDP today",
+          "url": "https://sports.yahoo.com/college-sports/articles/where-watch-michigan-hockey-vs-111537695.html",
           "date": "2027-01-02"
         },
         {
-          "title": "Anthony Mantha injury update as Devils forward suffers scary leg injury",
-          "url": "https://sports.yahoo.com/nhl/articles/anthony-mantha-injury-devils-forward-031221335.html",
+          "title": "6 New Year’s resolutions for Kentucky athletics in 2027",
+          "url": "https://sports.yahoo.com/college-sports/articles/6-resolutions-kentucky-athletics-2027-111500404.html",
           "date": "2027-01-02"
         },
         {
-          "title": "Detroit Lions Reveal Uniform Combo for NFC North Championship Game",
-          "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-reveal-uniform-combo-030815000.html",
+          "title": "Joe Craft was inspired by Big Blue Nation in Nashville, and the timing matters for Will Stein",
+          "url": "https://sports.yahoo.com/college-football/articles/joe-craft-inspired-big-blue-111500207.html",
           "date": "2027-01-02"
         },
         {
-          "title": "Pistons open 2027 calendar year with home win vs. Magic",
-          "url": "https://sports.yahoo.com/nba/articles/pistons-open-2027-calendar-home-030629986.html",
+          "title": "Confirmed Man United XI vs Brighton & Hove Albion: Luke Shaw misses out",
+          "url": "https://sports.yahoo.com/soccer/articles/confirmed-man-united-xi-vs-111400001.html",
           "date": "2027-01-02"
         },
         {
-          "title": "Mercedes Moné Says She's Now The Highest-Paid Woman In Wrestling History",
-          "url": "https://sports.yahoo.com/wrestling/articles/mercedes-mon-says-shes-now-030618902.html",
+          "title": "🚨 BREAKING: Ipswich confirm Rafa Benítez as new manager",
+          "url": "https://sports.yahoo.com/soccer/articles/breaking-ipswich-confirm-rafa-ben-111400212.html",
           "date": "2027-01-02"
         },
         {
-          "title": "Source: Matyus McLain turns down seven-figure deal to return to WSU",
-          "url": "https://sports.yahoo.com/college-football/articles/source-matyus-mclain-turns-down-030500513.html",
+          "title": "NFL predictions: Jets look to continue late season surge when they face the Vikings",
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-predictions-jets-look-continue-111244506.html",
           "date": "2027-01-02"
         },
         {
-          "title": "Georgia’s Rasean Dinkins regrets mocking arrest with handcuff celebration after Peach Bowl INT",
-          "url": "https://sports.yahoo.com/college-football/articles/georgia-rasean-dinkins-regrets-mocking-030459296.html",
+          "title": "🚨 Premier League bombshell: Benítez named new Ipswich manager",
+          "url": "https://sports.yahoo.com/soccer/articles/premier-league-bombshell-ben-tez-111200793.html",
           "date": "2027-01-02"
         }
       ]
@@ -724,18 +724,18 @@
       "name": "MarketWatch",
       "url": "https://feeds.marketwatch.com/marketwatch/topstories/",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
+        {
+          "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+          "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+          "date": "2027-01-02"
+        },
         {
           "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
           "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
           "date": "2027-01-02"
-        },
-        {
-          "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
-          "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-          "date": "2027-01-01"
         },
         {
           "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
@@ -775,18 +775,33 @@
       "name": "CNBC",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
-          "title": "Trump says the U.S. has launched airstrikes against Iran",
+          "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
           "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+          "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+          "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
           "date": "2027-01-02"
         },
         {
           "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
           "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
           "date": "2027-01-01"
+        },
+        {
+          "title": "Domain experts: How industry experience can help you land your dream AI job",
+          "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+          "date": "2027-01-02"
         },
         {
           "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
@@ -799,23 +814,8 @@
           "date": "2026-12-31"
         },
         {
-          "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-          "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-          "date": "2026-12-31"
-        },
-        {
           "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
           "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-          "date": "2026-12-31"
-        },
-        {
-          "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-          "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Energy investing outlook for 2027: Four themes to watch",
-          "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
           "date": "2026-12-31"
         }
       ]
@@ -827,7 +827,7 @@
       "url": "https://www.ft.com/rss/home/us",
       "status": "unavailable",
       "generatedAt": null,
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": []
     },
     {
@@ -837,7 +837,7 @@
       "url": "https://www.investopedia.com/feedbuilder/feed/getfeed/?feedName=rss_headline",
       "status": "unavailable",
       "generatedAt": null,
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": []
     },
     {
@@ -846,8 +846,8 @@
       "name": "ScienceDaily",
       "url": "https://www.sciencedaily.com/rss/all.xml",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
           "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
@@ -897,9 +897,14 @@
       "name": "NASA",
       "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
+        {
+          "title": "APOD: 2027 January 2 – Galaxies in Space",
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+          "date": "2027-01-02"
+        },
         {
           "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
           "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
@@ -934,11 +939,6 @@
           "title": "Counting Down to 2027: One",
           "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
           "date": "2026-12-31"
-        },
-        {
-          "title": "2026 NASA Engineering & Safety Center Honor Awards",
-          "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-          "date": "2026-12-30"
         }
       ]
     },
@@ -948,9 +948,14 @@
       "name": "New Scientist",
       "url": "https://www.newscientist.com/feed/home",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
+        {
+          "title": "Biodegradable sunscreen achieves SPF of 76 and stays on skin for days",
+          "url": "https://www.newscientist.com/article/2606225-biodegradable-sunscreen-achieves-spf-of-76-and-stays-on-skin-for-days/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+          "date": "2027-01-02"
+        },
         {
           "title": "Why the 2027 total solar eclipse will be especially spectacular",
           "url": "https://www.newscientist.com/article/2601907-why-the-2027-total-solar-eclipse-will-be-especially-spectacular/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
@@ -985,11 +990,6 @@
           "title": "The surprising truth about how much protein you really need",
           "url": "https://www.newscientist.com/article/2606140-the-surprising-truth-about-how-much-protein-you-really-need/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
           "date": "2026-12-30"
-        },
-        {
-          "title": "The best new popular-science books of January 2027",
-          "url": "https://www.newscientist.com/article/2605971-the-best-new-popular-science-books-of-january-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-          "date": "2026-12-30"
         }
       ]
     },
@@ -999,8 +999,8 @@
       "name": "Nature",
       "url": "https://www.nature.com/nature.rss",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
           "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
@@ -1051,7 +1051,7 @@
       "url": "https://hnrss.org/frontpage?q=kubernetes+OR+terraform+OR+devops+OR+SRE+OR+platform",
       "status": "stale",
       "generatedAt": "2026-12-26T21:45:05+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
           "title": "We are investigating a security incident affecting the Gem platform",
@@ -1066,8 +1066,8 @@
       "name": "The New Stack",
       "url": "https://thenewstack.io/feed/",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
           "title": "A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer",
@@ -1117,8 +1117,8 @@
       "name": "DevOps.com",
       "url": "https://devops.com/feed/",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
           "title": "Best of 2026: Claude Code Remote Control Keeps Your Agent Local and Puts it in Your Pocket",
@@ -1168,8 +1168,8 @@
       "name": "CNCF Blog",
       "url": "https://www.cncf.io/feed/",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
           "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
@@ -1219,8 +1219,8 @@
       "name": "SRE Weekly",
       "url": "https://sreweekly.com/feed/",
       "status": "ok",
-      "generatedAt": "2027-01-02T03:26:15+00:00",
-      "lastAttemptAt": "2027-01-02T03:26:15+00:00",
+      "generatedAt": "2027-01-02T11:25:08+00:00",
+      "lastAttemptAt": "2027-01-02T11:25:08+00:00",
       "items": [
         {
           "title": "SRE Weekly Issue #549",
